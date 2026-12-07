@@ -144,3 +144,54 @@ function setupPrompts() {
 setupHubFilters();
 setupMoreTags();
 setupPrompts();
+setupVideoInteractions(document);
+
+function videoEmbedUrl(url, autoplay = false) {
+  return `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(url)}&show_text=false&width=360&t=0${autoplay ? '&autoplay=1' : ''}`;
+}
+
+function createVideoIframe(url, title) {
+  const iframe = document.createElement('iframe');
+  iframe.width = '360';
+  iframe.height = '640';
+  iframe.loading = 'lazy';
+  iframe.allowFullscreen = true;
+  iframe.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share';
+  iframe.title = title;
+  iframe.setAttribute('frameborder', '0');
+  iframe.setAttribute('scrolling', 'no');
+  iframe.src = videoEmbedUrl(url, true);
+  return iframe;
+}
+
+function setupVideoInteractions(scope) {
+  scope.querySelectorAll('[data-video-play]').forEach(poster => {
+    poster.addEventListener('click', event => {
+      event.preventDefault();
+      const frame = poster.closest('[data-video-frame]');
+      poster.replaceWith(createVideoIframe(poster.dataset.videoUrl, poster.dataset.videoTitle));
+      frame.classList.add('is-playing');
+    });
+  });
+  const modal = scope.querySelector('[data-video-modal]');
+  if (!modal) return;
+  let returnFocus = null;
+  const frame = modal.querySelector('[data-video-modal-frame]');
+  const extraLink = modal.querySelector('[data-video-extra]');
+  function close() {
+    if (modal.open) modal.close();
+    frame.replaceChildren();
+    if (returnFocus?.isConnected) returnFocus.focus();
+  }
+  scope.querySelectorAll('[data-video-open]').forEach(button => button.addEventListener('click', event => {
+    event.preventDefault();
+    returnFocus = button;
+    frame.replaceChildren(createVideoIframe(button.dataset.videoUrl, button.dataset.videoTitle));
+    extraLink.href = button.closest('.extra-card')?.querySelector('h3 a')?.href || '#';
+    modal.showModal();
+    modal.querySelector('[data-video-close]').focus();
+  }));
+  modal.querySelector('[data-video-close]').addEventListener('click', close);
+  modal.addEventListener('click', event => { if (event.target === modal) close(); });
+  modal.addEventListener('close', () => { frame.replaceChildren(); if (returnFocus?.isConnected) returnFocus.focus(); });
+}

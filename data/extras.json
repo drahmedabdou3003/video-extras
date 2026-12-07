@@ -1,227 +1,520 @@
 [
   {
     "slug": "pdf24-guide",
-    "requested_file": ["pdf"],
-    "status": "published",
+    "requested_file": [
+      "pdf"
+    ],
+    "status": "draft",
     "published_at": "2026-11-30",
     "eyebrow": "PDF24 · FREE TOOL",
     "title": "PDF24: كل اللي محتاجه للتعامل مع ملفات الـ PDF في مكان واحد",
     "short_title": "دليل PDF24",
     "description": "برنامج مجاني بيحل أغلب مشاكل الباحثين مع ملفات الـ PDF: OCR، تحويل لـ Word، دمج، ضغط، استخراج صور وصفحات، ومقارنة نسختين من الرسالة.",
-    "tags": ["PDF24", "OCR", "أدوات مجانية"],
+    "tags": [
+      "PDF24",
+      "OCR",
+      "أدوات مجانية"
+    ],
     "video_url": "",
     "blocks": [
-      { "type": "text", "title": "ليه PDF24؟", "body": "لو عندك بحث مش قادر تنسخ منه كلمة، أو ملف رسالة حجمه كبير ومش عارف ترفعه، أو عايز تستخرج صور وجداول من بحث، بدل ما تلف على أكتر من موقع، الأدوات كلها موجودة هنا. البرنامج مجاني، وتقدر تستخدمه من المتصفح أو تنزّله على جهازك لو بتستخدم Windows." },
-      { "type": "tools", "title": "ابدأ بالطريقة المناسبة ليك", "items": [
-        { "name": "PDF24 Creator", "note": "لو بتستخدم Windows: نزّل البرنامج، ثبّته، وافتح PDF24 Toolbox واختار الأداة.", "url": "https://www.pdf24.org/" },
-        { "name": "PDF24 Tools", "note": "لو بتستخدم Mac أو Linux أو الموبايل: افتح الأدوات من المتصفح، مش محتاج تعمل حساب.", "url": "https://tools.pdf24.org/" }
-      ] },
-      { "type": "note", "tone": "warn", "title": "خد بالك من خصوصية أبحاثك", "items": [
-        "نسخة PDF24 Creator بتشتغل على جهازك من غير رفع الملفات على الإنترنت.",
-        "أدوات الموقع كتير منها بيعالج الملفات على السيرفرات، وطبقًا للموقع بيتم حذفها تلقائيًا خلال ساعة.",
-        "لو معاك رسالة غير منشورة أو بيانات مرضى أو مستندات سرية، استخدم النسخة المحلية والتزم بسياسة الخصوصية الخاصة بمؤسستك."
-      ] },
-      { "type": "cards", "title": "أهم 10 استخدامات للباحثين", "items": [
-        { "title": "PDF OCR", "body": "خلّي البحث المصوّر قابل للبحث والنسخ. اختار OCR وحدد لغة المستند." },
-        { "title": "PDF to Word", "body": "انقل نص أو جدول من PDF علشان تشتغل عليه. لو المستند مصوّر، اعمل OCR الأول." },
-        { "title": "Merge PDF", "body": "جمّع فصول الرسالة أو الملاحق والاستبيانات في ملف واحد، ورتّب الملفات قبل الدمج." },
-        { "title": "Compress PDF", "body": "لو منصة المجلة أو الجامعة محددة حجم للرفع، اضغط نسخة من الملف واضبط جودة الصور." },
-        { "title": "Extract PDF pages", "body": "احفظ الفصل أو الصفحات اللي محتاجها من كتاب كبير في ملف مستقل." },
-        { "title": "Extract PDF images", "body": "احفظ الصور المضمّنة في البحث بدل الـ Screenshot." },
-        { "title": "Compare PDFs", "body": "قارن النسخة القديمة والجديدة من الرسالة بعد تعديلات المشرف." },
-        { "title": "Rearrange PDF pages", "body": "رتّب صفحات الملاحق أو الملفات الممسوحة ضوئيًا بالسحب والإفلات." },
-        { "title": "PDF Converter", "body": "حوّل ملفات Word وExcel والصور لـ PDF، أو من PDF لصيغة تانية." },
-        { "title": "Redact PDF", "body": "شيل البيانات الحساسة فعلًا من نسخة المشاركة، مش مجرد مربع أسود فوقها." }
-      ] },
-      { "type": "steps", "title": "لو عندك بحث مصوّر، جرّب الخطوات دي", "items": [
-        { "title": "افتح أداة PDF OCR" },
-        { "title": "اختار البحث اللي مش قادر تنسخ منه" },
-        { "title": "حدّد لغة النص ودوس Start OCR" },
-        { "title": "احفظ الملف الجديد وجرّب تبحث فيه عن كلمة" },
-        { "title": "لو محتاج تعدّل النص، استخدم PDF to Word بعد الـ OCR" }
-      ] },
-      { "type": "note", "tone": "warn", "title": "الـ OCR مش معناه إن النص بقى صحيح ١٠٠٪", "items": [
-        "راجع الأرقام والمصطلحات العلمية والمعادلات والجداول بعد التحويل، خصوصًا لو البحث بالعربي أو جودة المسح ضعيفة.",
-        "متستبدلش نسخة البحث الأصلية بالنسخة المحوّلة. احتفظ بالنسختين."
-      ] },
-      { "type": "note", "tone": "ok", "title": "قبل ما تبعت الملف أو تستخدمه في رسالتك", "items": [
-        "بعد الضغط، كبّر الصور والـ Figures واتأكد إنها واضحة، خصوصًا لو هتقدمها لمجلة علمية.",
-        "بعد التحويل، راجع الجداول والنصوص العربية والمعادلات، لأن التنسيق ممكن يتغير.",
-        "لو هتعيد استخدام صورة أو جدول من بحث منشور، اذكر المصدر والتزم بترخيص النشر."
-      ] }
+      {
+        "type": "text",
+        "title": "ليه PDF24؟",
+        "body": "لو عندك بحث مش قادر تنسخ منه كلمة، أو ملف رسالة حجمه كبير ومش عارف ترفعه، أو عايز تستخرج صور وجداول من بحث، بدل ما تلف على أكتر من موقع، الأدوات كلها موجودة هنا. البرنامج مجاني، وتقدر تستخدمه من المتصفح أو تنزّله على جهازك لو بتستخدم Windows."
+      },
+      {
+        "type": "tools",
+        "title": "ابدأ بالطريقة المناسبة ليك",
+        "items": [
+          {
+            "name": "PDF24 Creator",
+            "note": "لو بتستخدم Windows: نزّل البرنامج، ثبّته، وافتح PDF24 Toolbox واختار الأداة.",
+            "url": "https://www.pdf24.org/"
+          },
+          {
+            "name": "PDF24 Tools",
+            "note": "لو بتستخدم Mac أو Linux أو الموبايل: افتح الأدوات من المتصفح، مش محتاج تعمل حساب.",
+            "url": "https://tools.pdf24.org/"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "خد بالك من خصوصية أبحاثك",
+        "items": [
+          "نسخة PDF24 Creator بتشتغل على جهازك من غير رفع الملفات على الإنترنت.",
+          "أدوات الموقع كتير منها بيعالج الملفات على السيرفرات، وطبقًا للموقع بيتم حذفها تلقائيًا خلال ساعة.",
+          "لو معاك رسالة غير منشورة أو بيانات مرضى أو مستندات سرية، استخدم النسخة المحلية والتزم بسياسة الخصوصية الخاصة بمؤسستك."
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "أهم 10 استخدامات للباحثين",
+        "items": [
+          {
+            "title": "PDF OCR",
+            "body": "خلّي البحث المصوّر قابل للبحث والنسخ. اختار OCR وحدد لغة المستند."
+          },
+          {
+            "title": "PDF to Word",
+            "body": "انقل نص أو جدول من PDF علشان تشتغل عليه. لو المستند مصوّر، اعمل OCR الأول."
+          },
+          {
+            "title": "Merge PDF",
+            "body": "جمّع فصول الرسالة أو الملاحق والاستبيانات في ملف واحد، ورتّب الملفات قبل الدمج."
+          },
+          {
+            "title": "Compress PDF",
+            "body": "لو منصة المجلة أو الجامعة محددة حجم للرفع، اضغط نسخة من الملف واضبط جودة الصور."
+          },
+          {
+            "title": "Extract PDF pages",
+            "body": "احفظ الفصل أو الصفحات اللي محتاجها من كتاب كبير في ملف مستقل."
+          },
+          {
+            "title": "Extract PDF images",
+            "body": "احفظ الصور المضمّنة في البحث بدل الـ Screenshot."
+          },
+          {
+            "title": "Compare PDFs",
+            "body": "قارن النسخة القديمة والجديدة من الرسالة بعد تعديلات المشرف."
+          },
+          {
+            "title": "Rearrange PDF pages",
+            "body": "رتّب صفحات الملاحق أو الملفات الممسوحة ضوئيًا بالسحب والإفلات."
+          },
+          {
+            "title": "PDF Converter",
+            "body": "حوّل ملفات Word وExcel والصور لـ PDF، أو من PDF لصيغة تانية."
+          },
+          {
+            "title": "Redact PDF",
+            "body": "شيل البيانات الحساسة فعلًا من نسخة المشاركة، مش مجرد مربع أسود فوقها."
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "title": "لو عندك بحث مصوّر، جرّب الخطوات دي",
+        "items": [
+          {
+            "title": "افتح أداة PDF OCR"
+          },
+          {
+            "title": "اختار البحث اللي مش قادر تنسخ منه"
+          },
+          {
+            "title": "حدّد لغة النص ودوس Start OCR"
+          },
+          {
+            "title": "احفظ الملف الجديد وجرّب تبحث فيه عن كلمة"
+          },
+          {
+            "title": "لو محتاج تعدّل النص، استخدم PDF to Word بعد الـ OCR"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "الـ OCR مش معناه إن النص بقى صحيح ١٠٠٪",
+        "items": [
+          "راجع الأرقام والمصطلحات العلمية والمعادلات والجداول بعد التحويل، خصوصًا لو البحث بالعربي أو جودة المسح ضعيفة.",
+          "متستبدلش نسخة البحث الأصلية بالنسخة المحوّلة. احتفظ بالنسختين."
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "ok",
+        "title": "قبل ما تبعت الملف أو تستخدمه في رسالتك",
+        "items": [
+          "بعد الضغط، كبّر الصور والـ Figures واتأكد إنها واضحة، خصوصًا لو هتقدمها لمجلة علمية.",
+          "بعد التحويل، راجع الجداول والنصوص العربية والمعادلات، لأن التنسيق ممكن يتغير.",
+          "لو هتعيد استخدام صورة أو جدول من بحث منشور، اذكر المصدر والتزم بترخيص النشر."
+        ]
+      }
     ]
   },
   {
     "slug": "rank-papers-prompt",
-    "requested_file": ["rank"],
+    "requested_file": [
+      "rank"
+    ],
     "status": "published",
     "published_at": "2026-11-07",
     "eyebrow": "PROMPT · CLAUDE",
     "title": "رتّب أبحاثك حسب رسالتك إنت ببرومبت واحد",
     "short_title": "برومبت ترتيب الأبحاث",
     "description": "نزّل الأبحاث بالملخصات من Scopus أو PubMed، وخلّي Claude يرتبها حسب أولويتها لرسالتك في ملف Excel، من غير ما يحذف ولا بحث.",
-    "tags": ["Claude", "Scopus", "برومبت"],
-    "video_url": "",
+    "tags": [
+      "Claude",
+      "Scopus",
+      "برومبت"
+    ],
+    "video_url": "https://www.facebook.com/reel/2072294943486152/",
     "blocks": [
-      { "type": "text", "title": "المشكلة", "body": "المشكلة غالبًا مش في قلة المصادر. المشكلة إنك بتحمّل مئات الأبحاث ومش عارف تبدأ منين. الطريقة دي بتخلي الـ AI يرتبلك الأبحاث حسب رسالتك إنت، من غير ما يحذف ولا بحث." },
-      { "type": "steps", "title": "الخطوات", "items": [
-        { "title": "ابحث صح", "body": "اكتب على الأقل المتغيرين بتوعك والعينة واربطهم بـ AND، مثلًا: \"artificial intelligence\" AND \"academic performance\" AND \"university students\". بعدها استخدم الـ Filters لحد ما توصل لعدد معقول." },
-        { "title": "نزّل الأبحاث بالملخصات", "body": "Select All ثم Export بصيغة CSV، وعلّم على كل البيانات وأهمها Abstract & keywords." },
-        { "title": "خلّي الـ AI يرتبهم", "body": "افتح Claude، ارفع ملف الـ CSV، الصق البرومبت وغيّر الكلام اللي بين [ ]. معانا أخد حوالي ٥ دقايق ورجّع ملف Excel." }
-      ] },
-      { "type": "note", "tone": "warn", "title": "تنبيه عن Scopus", "items": [
-        "Scopus مدفوعة ولازم جامعتك تكون مشتركة. في مصر تقدر توصلها من بنك المعرفة المصري.",
-        "مفيش اشتراك؟ الطريقة تنفع مع أي قاعدة بيانات بتنزّل الأبحاث بالملخصات، زي PubMed المجاني للمجالات الطبية."
-      ] },
-      { "type": "prompt", "title": "البرومبت المستخدم في الفيديو", "tool": "Claude", "variants": [
-        { "label": "عربي", "filename": "rank-papers-prompt-ar.txt", "text": "أنا باحث بكتب رسالة، ومحتاج مساعدتك في ترتيب الأبحاث اللي جمعتها.\n\nبيانات رسالتي:\n- عنوان الرسالة: [اكتب العنوان]\n- التخصص: [اكتب التخصص]\n- السؤال البحثي أو الأهداف: [اكتب السؤال أو الأهداف]\n- العينة: [اكتب العينة]\n- المتغيرات الأساسية: [اكتب المتغيرات]\n- النقطة اللي بكتب فيها دلوقتي (اختياري): [اكتب النقطة]\n\nالملف المرفق فيه أبحاث نزّلتها من قاعدة بيانات، ومعاها العناوين والملخصات والـ DOI.\n\nالمطلوب:\n١. اقرأ ملخص كل بحث بنفسك، ومتعتمدش على البحث عن كلمات مفتاحية بس علشان تحكم على أهميته.\n٢. رتّب كل الأبحاث حسب أولويتها لرسالتي (عالية / متوسطة / قليلة).\n٣. لكل بحث اكتب: الترتيب، العنوان، السنة، المجلة، الـ DOI زي ما هو مكتوب في الملف بالظبط، الأولوية، أنسب Chapter أستخدمه فيه (المقدمة / الدراسات السابقة / المنهجية / المناقشة)، وسبب الترشيح في سطر واحد.\n٤. متحذفش ولا بحث. الأبحاث الأقل أهمية حطها في آخر الجدول ومعاها السبب.\n٥. استخدم الأبحاث اللي في الملف بس. لو بحث مالوش DOI في الملف، اكتب \"مفيش DOI في الملف\". ممنوع تضيف أي بحث من عندك.\n٦. سلّمني النتيجة في ملف Excel أقدر أحمله." },
-        { "label": "English", "filename": "rank-papers-prompt-en.txt", "text": "I am writing my thesis and I need your help prioritizing the papers I collected.\n\nMy thesis:\n- Title: [write the title]\n- Discipline: [write your field]\n- Research question / objectives: [write them]\n- Population / sample: [write the sample]\n- Main variables: [write the variables]\n- The point I am writing now (optional): [write the point]\n\nThe attached file is a database export with titles, abstracts, and DOIs.\n\nYour task:\n1. Read the abstract of every paper yourself. Do not judge relevance by keyword matching alone.\n2. Rank all papers by priority for my thesis (High / Medium / Low).\n3. For each paper give: rank, title, year, journal, DOI exactly as written in the file, priority, best chapter to use it in (Introduction / Literature Review / Methods / Discussion), and a one-line reason.\n4. Do not exclude any paper. Put less relevant papers at the end with the reason.\n5. Use only papers from the file. If a paper has no DOI in the file, write \"No DOI in file\". Never add a paper that is not in the file.\n6. Give me the final result as a downloadable Excel file." }
-      ] },
-      { "type": "note", "tone": "warn", "title": "لو أبحاثك أكتر من ٢٠٠", "items": [
-        "جربناها على ٢١٩ بحث في برومبت واحد واشتغلت على النسخة المجانية.",
-        "لو أكتر من كده: قسّم الأبحاث على كذا ملف وشغّل البرومبت على كل ملف لوحده، أو استخدم نسخة مدفوعة."
-      ] },
-      { "type": "note", "tone": "ok", "title": "قبل ما تبدأ تقرا", "items": [
-        "الترتيب بيقولك تبدأ بإيه، مش بيقولك تستغنى عن إيه.",
-        "قبل ما تستشهد بأي بحث، افتح الـ DOI واقرا الـ Full Text بنفسك. الـ AI رشّح من الملخص، والحكم النهائي ليك إنت."
-      ] }
+      {
+        "type": "text",
+        "title": "المشكلة",
+        "body": "المشكلة غالبًا مش في قلة المصادر. المشكلة إنك بتحمّل مئات الأبحاث ومش عارف تبدأ منين. الطريقة دي بتخلي الـ AI يرتبلك الأبحاث حسب رسالتك إنت، من غير ما يحذف ولا بحث."
+      },
+      {
+        "type": "steps",
+        "title": "الخطوات",
+        "items": [
+          {
+            "title": "ابحث صح",
+            "body": "اكتب على الأقل المتغيرين بتوعك والعينة واربطهم بـ AND، مثلًا: \"artificial intelligence\" AND \"academic performance\" AND \"university students\". بعدها استخدم الـ Filters لحد ما توصل لعدد معقول."
+          },
+          {
+            "title": "نزّل الأبحاث بالملخصات",
+            "body": "Select All ثم Export بصيغة CSV، وعلّم على كل البيانات وأهمها Abstract & keywords."
+          },
+          {
+            "title": "خلّي الـ AI يرتبهم",
+            "body": "افتح Claude، ارفع ملف الـ CSV، الصق البرومبت وغيّر الكلام اللي بين [ ]. معانا أخد حوالي ٥ دقايق ورجّع ملف Excel."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "تنبيه عن Scopus",
+        "items": [
+          "Scopus مدفوعة ولازم جامعتك تكون مشتركة. في مصر تقدر توصلها من بنك المعرفة المصري.",
+          "مفيش اشتراك؟ الطريقة تنفع مع أي قاعدة بيانات بتنزّل الأبحاث بالملخصات، زي PubMed المجاني للمجالات الطبية."
+        ]
+      },
+      {
+        "type": "prompt",
+        "title": "البرومبت المستخدم في الفيديو",
+        "tool": "Claude",
+        "variants": [
+          {
+            "label": "عربي",
+            "filename": "rank-papers-prompt-ar.txt",
+            "text": "أنا باحث بكتب رسالة، ومحتاج مساعدتك في ترتيب الأبحاث اللي جمعتها.\n\nبيانات رسالتي:\n- عنوان الرسالة: [اكتب العنوان]\n- التخصص: [اكتب التخصص]\n- السؤال البحثي أو الأهداف: [اكتب السؤال أو الأهداف]\n- العينة: [اكتب العينة]\n- المتغيرات الأساسية: [اكتب المتغيرات]\n- النقطة اللي بكتب فيها دلوقتي (اختياري): [اكتب النقطة]\n\nالملف المرفق فيه أبحاث نزّلتها من قاعدة بيانات، ومعاها العناوين والملخصات والـ DOI.\n\nالمطلوب:\n١. اقرأ ملخص كل بحث بنفسك، ومتعتمدش على البحث عن كلمات مفتاحية بس علشان تحكم على أهميته.\n٢. رتّب كل الأبحاث حسب أولويتها لرسالتي (عالية / متوسطة / قليلة).\n٣. لكل بحث اكتب: الترتيب، العنوان، السنة، المجلة، الـ DOI زي ما هو مكتوب في الملف بالظبط، الأولوية، أنسب Chapter أستخدمه فيه (المقدمة / الدراسات السابقة / المنهجية / المناقشة)، وسبب الترشيح في سطر واحد.\n٤. متحذفش ولا بحث. الأبحاث الأقل أهمية حطها في آخر الجدول ومعاها السبب.\n٥. استخدم الأبحاث اللي في الملف بس. لو بحث مالوش DOI في الملف، اكتب \"مفيش DOI في الملف\". ممنوع تضيف أي بحث من عندك.\n٦. سلّمني النتيجة في ملف Excel أقدر أحمله."
+          },
+          {
+            "label": "English",
+            "filename": "rank-papers-prompt-en.txt",
+            "text": "I am writing my thesis and I need your help prioritizing the papers I collected.\n\nMy thesis:\n- Title: [write the title]\n- Discipline: [write your field]\n- Research question / objectives: [write them]\n- Population / sample: [write the sample]\n- Main variables: [write the variables]\n- The point I am writing now (optional): [write the point]\n\nThe attached file is a database export with titles, abstracts, and DOIs.\n\nYour task:\n1. Read the abstract of every paper yourself. Do not judge relevance by keyword matching alone.\n2. Rank all papers by priority for my thesis (High / Medium / Low).\n3. For each paper give: rank, title, year, journal, DOI exactly as written in the file, priority, best chapter to use it in (Introduction / Literature Review / Methods / Discussion), and a one-line reason.\n4. Do not exclude any paper. Put less relevant papers at the end with the reason.\n5. Use only papers from the file. If a paper has no DOI in the file, write \"No DOI in file\". Never add a paper that is not in the file.\n6. Give me the final result as a downloadable Excel file."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "لو أبحاثك أكتر من ٢٠٠",
+        "items": [
+          "جربناها على ٢١٩ بحث في برومبت واحد واشتغلت على النسخة المجانية.",
+          "لو أكتر من كده: قسّم الأبحاث على كذا ملف وشغّل البرومبت على كل ملف لوحده، أو استخدم نسخة مدفوعة."
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "ok",
+        "title": "قبل ما تبدأ تقرا",
+        "items": [
+          "الترتيب بيقولك تبدأ بإيه، مش بيقولك تستغنى عن إيه.",
+          "قبل ما تستشهد بأي بحث، افتح الـ DOI واقرا الـ Full Text بنفسك. الـ AI رشّح من الملخص، والحكم النهائي ليك إنت."
+        ]
+      }
     ]
   },
   {
     "slug": "research-gap-prompts",
-    "requested_file": ["gap_ar", "gap_en"],
+    "requested_file": [
+      "gap_ar",
+      "gap_en"
+    ],
     "status": "published",
     "published_at": "2026-10-17",
     "eyebrow": "PROMPTS · GEMINI NOTEBOOK + CLAUDE",
     "title": "من الدراسات السابقة لأفكار بحثية حقيقية: برومبتين",
     "short_title": "برومبتات الفجوة البحثية",
     "description": "برومبت يستخرج الفجوات البحثية من دراساتك في Gemini Notebook، وبرومبت تاني يحوّلها لـ 5 أفكار بحثية وينقدها كممتحن صارم. بالعربي والإنجليزي.",
-    "tags": ["NotebookLM", "Claude", "فجوة بحثية"],
-    "video_url": "",
+    "tags": [
+      "NotebookLM",
+      "Claude",
+      "فجوة بحثية"
+    ],
+    "video_url": "https://www.facebook.com/reel/1105890905491874/",
     "blocks": [
-      { "type": "steps", "title": "قبل ما تبدأ", "items": [
-        { "title": "اجمع دراسات حديثة", "body": "في النقطة البحثية اللي مهتم بيها، وحمّل النص الكامل." },
-        { "title": "ارفعها على Gemini Notebook", "body": "NotebookLM سابقًا، واعمل Select All للمصادر." },
-        { "title": "غيّر الكلام اللي بين [ ]", "body": "بتفاصيل موضوعك قبل ما تبعت البرومبت التاني." }
-      ] },
-      { "type": "prompt", "title": "البرومبت الأول: استخراج الفجوات البحثية", "tool": "Gemini Notebook", "variants": [
-        { "label": "عربي", "filename": "research-gaps-prompt-ar.txt", "text": "تصرّف كمحلل بحث علمي أكاديمي. اقرأ كل المصادر الموجودة في هذا الـ Notebook بعناية.\n\nاستخرج من كل دراسة:\n1. القيود (Limitations) التي ذكرها الباحثون\n2. الأسئلة البحثية التي لم تتم الإجابة عنها (من قسم Future Research أو الخاتمة)\n3. النتائج التي تتعارض مع دراسات أخرى في هذا الـ Notebook\n4. الفجوات البحثية المحتملة\n\nالقواعد:\n- استخدم المصادر المرفوعة فقط، ولا تضف أي معلومات من خارجها.\n- اذكر المصدر لكل نقطة.\n- إذا لم تذكر الدراسة أحد هذه البنود، اكتب \"غير مذكور\".\n\nالمخرجات:\n- جدول واحد بالأعمدة التالية: الدراسة (الباحث، السنة) | القيود | الأسئلة غير المُجاب عنها | النتائج المتعارضة | الفجوات المحتملة\n- ثم قائمة مختصرة بالفجوات التي تكررت في أكثر من دراسة." },
-        { "label": "English", "filename": "research-gaps-prompt-en.txt", "text": "You are an academic research analyst. Read every source in this notebook carefully.\n\nFor each study, extract:\n1. Limitations reported by the authors\n2. Unanswered research questions (from the Future Research or Conclusion sections)\n3. Findings that conflict with other studies in this notebook\n4. Potential research gaps\n\nRules:\n- Use only the uploaded sources. Do not add outside information.\n- Cite the source for every point.\n- If a study does not mention something, write \"Not reported\".\n\nOutput:\n- One table with these columns: Study (author, year) | Limitations | Unanswered questions | Conflicting findings | Potential gaps\n- Then a short list of the gaps that appear in more than one study." }
-      ] },
-      { "type": "note", "tone": "ok", "title": "بعد ما الجدول يطلع", "items": ["دوس على أرقام المصادر واتأكد من أهم الفجوات في الـ Paper نفسه."] },
-      { "type": "prompt", "title": "البرومبت التاني: توليد الأفكار البحثية ونقدها", "tool": "Claude أو أي أداة AI", "variants": [
-        { "label": "عربي", "filename": "research-ideas-prompt-ar.txt", "text": "تصرّف كأستاذ جامعي خبير ومشرف رسائل علمية متمرس في تخصص [تخصصك].\n\nأمامك جدول بالفجوات البحثية المستخرجة من دراسات حديثة عن [موضوعك]:\n[الصق جدول الفجوات هنا]\n\nالمطلوب:\n1. اقترح أفضل 5 أفكار بحثية مبنية على هذه الفجوات فقط. يجب أن تكون كل فكرة واقعية لطالب [ماجستير / دكتوراه] لديه [الوقت، الإمكانيات، مكان التطبيق].\n2. لكل فكرة اكتب: عنوانًا مقترحًا، والسؤال البحثي (بصيغة PICO إن أمكن)، والفجوة التي تعالجها، والتصميم البحثي المقترح، والعينة المطلوبة.\n3. انقد كل فكرة كممتحن صارم: نقاط الضعف، ومخاطر التنفيذ، والجوانب الأخلاقية.\n4. رتّب الأفكار الخمس واشرح سبب الترتيب.\n\nلا تدّعِ أن أي فكرة جديدة. ولكل فكرة، اذكر ما يجب أن أتحقق منه في الدراسات السابقة قبل عرضها على المشرف." },
-        { "label": "English", "filename": "research-ideas-prompt-en.txt", "text": "Act as a senior professor and experienced thesis supervisor in [your field].\n\nBelow is a table of research gaps extracted from recent studies on [your topic]:\n[paste the gaps table here]\n\nTask:\n1. Propose the 5 best research ideas based only on these gaps. Each idea must be realistic for a [Master's / PhD] student with [time, resources, setting].\n2. For each idea, give: a proposed title, the research question (in PICO format if it fits), the gap it addresses, a suggested study design, and the sample needed.\n3. Critique each idea as a strict examiner: weaknesses, feasibility risks, and ethical issues.\n4. Rank the 5 ideas and explain why.\n\nDo not claim that any idea is new. For each idea, list what I must check in the literature before presenting it to my supervisor." }
-      ] },
-      { "type": "note", "tone": "warn", "title": "خلي بالك", "items": ["الـ AI مش هيثبتلك إن الفكرة جديدة. ابحث ورا كل فكرة بنفسك وافهمها كويس جدًا قبل ما تعرضها على مشرفك."] }
+      {
+        "type": "steps",
+        "title": "قبل ما تبدأ",
+        "items": [
+          {
+            "title": "اجمع دراسات حديثة",
+            "body": "في النقطة البحثية اللي مهتم بيها، وحمّل النص الكامل."
+          },
+          {
+            "title": "ارفعها على Gemini Notebook",
+            "body": "NotebookLM سابقًا، واعمل Select All للمصادر."
+          },
+          {
+            "title": "غيّر الكلام اللي بين [ ]",
+            "body": "بتفاصيل موضوعك قبل ما تبعت البرومبت التاني."
+          }
+        ]
+      },
+      {
+        "type": "prompt",
+        "title": "البرومبت الأول: استخراج الفجوات البحثية",
+        "tool": "Gemini Notebook",
+        "variants": [
+          {
+            "label": "عربي",
+            "filename": "research-gaps-prompt-ar.txt",
+            "text": "تصرّف كمحلل بحث علمي أكاديمي. اقرأ كل المصادر الموجودة في هذا الـ Notebook بعناية.\n\nاستخرج من كل دراسة:\n1. القيود (Limitations) التي ذكرها الباحثون\n2. الأسئلة البحثية التي لم تتم الإجابة عنها (من قسم Future Research أو الخاتمة)\n3. النتائج التي تتعارض مع دراسات أخرى في هذا الـ Notebook\n4. الفجوات البحثية المحتملة\n\nالقواعد:\n- استخدم المصادر المرفوعة فقط، ولا تضف أي معلومات من خارجها.\n- اذكر المصدر لكل نقطة.\n- إذا لم تذكر الدراسة أحد هذه البنود، اكتب \"غير مذكور\".\n\nالمخرجات:\n- جدول واحد بالأعمدة التالية: الدراسة (الباحث، السنة) | القيود | الأسئلة غير المُجاب عنها | النتائج المتعارضة | الفجوات المحتملة\n- ثم قائمة مختصرة بالفجوات التي تكررت في أكثر من دراسة."
+          },
+          {
+            "label": "English",
+            "filename": "research-gaps-prompt-en.txt",
+            "text": "You are an academic research analyst. Read every source in this notebook carefully.\n\nFor each study, extract:\n1. Limitations reported by the authors\n2. Unanswered research questions (from the Future Research or Conclusion sections)\n3. Findings that conflict with other studies in this notebook\n4. Potential research gaps\n\nRules:\n- Use only the uploaded sources. Do not add outside information.\n- Cite the source for every point.\n- If a study does not mention something, write \"Not reported\".\n\nOutput:\n- One table with these columns: Study (author, year) | Limitations | Unanswered questions | Conflicting findings | Potential gaps\n- Then a short list of the gaps that appear in more than one study."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "ok",
+        "title": "بعد ما الجدول يطلع",
+        "items": [
+          "دوس على أرقام المصادر واتأكد من أهم الفجوات في الـ Paper نفسه."
+        ]
+      },
+      {
+        "type": "prompt",
+        "title": "البرومبت التاني: توليد الأفكار البحثية ونقدها",
+        "tool": "Claude أو أي أداة AI",
+        "variants": [
+          {
+            "label": "عربي",
+            "filename": "research-ideas-prompt-ar.txt",
+            "text": "تصرّف كأستاذ جامعي خبير ومشرف رسائل علمية متمرس في تخصص [تخصصك].\n\nأمامك جدول بالفجوات البحثية المستخرجة من دراسات حديثة عن [موضوعك]:\n[الصق جدول الفجوات هنا]\n\nالمطلوب:\n1. اقترح أفضل 5 أفكار بحثية مبنية على هذه الفجوات فقط. يجب أن تكون كل فكرة واقعية لطالب [ماجستير / دكتوراه] لديه [الوقت، الإمكانيات، مكان التطبيق].\n2. لكل فكرة اكتب: عنوانًا مقترحًا، والسؤال البحثي (بصيغة PICO إن أمكن)، والفجوة التي تعالجها، والتصميم البحثي المقترح، والعينة المطلوبة.\n3. انقد كل فكرة كممتحن صارم: نقاط الضعف، ومخاطر التنفيذ، والجوانب الأخلاقية.\n4. رتّب الأفكار الخمس واشرح سبب الترتيب.\n\nلا تدّعِ أن أي فكرة جديدة. ولكل فكرة، اذكر ما يجب أن أتحقق منه في الدراسات السابقة قبل عرضها على المشرف."
+          },
+          {
+            "label": "English",
+            "filename": "research-ideas-prompt-en.txt",
+            "text": "Act as a senior professor and experienced thesis supervisor in [your field].\n\nBelow is a table of research gaps extracted from recent studies on [your topic]:\n[paste the gaps table here]\n\nTask:\n1. Propose the 5 best research ideas based only on these gaps. Each idea must be realistic for a [Master's / PhD] student with [time, resources, setting].\n2. For each idea, give: a proposed title, the research question (in PICO format if it fits), the gap it addresses, a suggested study design, and the sample needed.\n3. Critique each idea as a strict examiner: weaknesses, feasibility risks, and ethical issues.\n4. Rank the 5 ideas and explain why.\n\nDo not claim that any idea is new. For each idea, list what I must check in the literature before presenting it to my supervisor."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "خلي بالك",
+        "items": [
+          "الـ AI مش هيثبتلك إن الفكرة جديدة. ابحث ورا كل فكرة بنفسك وافهمها كويس جدًا قبل ما تعرضها على مشرفك."
+        ]
+      }
     ]
   },
   {
     "slug": "notebooklm-comparison-table",
-    "requested_file": ["nblm"],
+    "requested_file": [
+      "nblm"
+    ],
     "status": "published",
-    "published_at": "2026-10-04",
+    "published_at": "2026-10-03",
     "eyebrow": "PROMPT · NOTEBOOKLM",
     "title": "برومبت جدول مقارنة الدراسات السابقة في NotebookLM",
     "short_title": "برومبت جدول المقارنة",
     "description": "برومبت يطلّع جدول مقارنة لكل الدراسات في مصادرك: السؤال، المنهجية، العينة، النتائج، القيود، والفجوات، مع توثيق كل معلومة بمصدرها.",
-    "tags": ["NotebookLM", "دراسات سابقة", "برومبت"],
-    "video_url": "",
+    "tags": [
+      "NotebookLM",
+      "دراسات سابقة",
+      "برومبت"
+    ],
+    "video_url": "https://www.facebook.com/reel/1413795960277220/",
     "blocks": [
-      { "type": "tools", "title": "الأداة المستخدمة", "items": [
-        { "name": "Gemini Notebook (NotebookLM)", "note": "ارفع الدراسات كمصادر، وبعدين الصق البرومبت.", "url": "https://notebooklm.google.com/" }
-      ] },
-      { "type": "prompt", "title": "البرومبت المستخدم في الفيديو", "tool": "NotebookLM", "variants": [
-        { "label": "English", "filename": "comparison-table-prompt-en.txt", "text": "Create a comparative table for ALL studies in the provided sources.\n\nFor each study, extract and compare:\n1. Research Question / Objective\n2. Study Context / Setting\n3. Population / Unit of Analysis\n4. Methodology / Research Methods\n5. Key Variables / Concepts\n6. Comparison / Reference Group, if applicable\n7. Main Outcome / Conclusion\n8. Key Quantitative / Qualitative Results\n9. Limitations / Sources of Bias\n10. Contribution / Evidence Gaps\n\nRules:\n- Include ALL relevant studies.\n- Do not infer or fabricate missing information; use \"NR\" if not reported and \"N/A\" if not applicable.\n- Adapt the terminology to the discipline and research design.\n- Preserve important numerical results when available.\n- Cite every extracted item to its source.\n- Keep the table concise and easy to compare.\n- After the table, summarize the main similarities, differences, consistent findings, conflicting findings, limitations, and evidence gaps across the studies.\n\nWrite the output in English." },
-        { "label": "عربي", "filename": "comparison-table-prompt-ar.txt", "text": "أنشئ جدولًا مقارنًا يشمل جميع الدراسات الموجودة في المصادر المقدمة.\n\nلكل دراسة، استخرج وقارن العناصر التالية:\n1. سؤال البحث / الهدف\n2. سياق الدراسة / مكان إجرائها\n3. مجتمع الدراسة / وحدة التحليل\n4. المنهجية / طرق البحث\n5. المتغيرات / المفاهيم الرئيسية\n6. مجموعة المقارنة / المجموعة المرجعية، إن وجدت\n7. النتيجة الرئيسية / الاستنتاج\n8. أهم النتائج الكمية / النوعية\n9. القيود / مصادر التحيز\n10. الإضافة العلمية / فجوات الأدلة\n\nالقواعد:\n- قم بتضمين جميع الدراسات ذات الصلة.\n- لا تستنتج أو تختلق أي معلومات غير مذكورة؛ استخدم \"NR\" إذا لم يتم الإبلاغ عنها، و\"N/A\" إذا كان العنصر غير منطبق.\n- استخدم المصطلحات المناسبة للتخصص وتصميم الدراسة.\n- حافظ على النتائج الرقمية المهمة عند توفرها.\n- وثّق كل معلومة مستخرجة بمصدرها.\n- اجعل الجدول مختصرًا وسهل المقارنة.\n- بعد الجدول، لخّص أوجه التشابه والاختلاف، والنتائج المتسقة والمتعارضة، والقيود، وفجوات الأدلة بين الدراسات.\n\nاكتب المخرجات باللغة العربية." }
-      ] }
+      {
+        "type": "tools",
+        "title": "الأداة المستخدمة",
+        "items": [
+          {
+            "name": "Gemini Notebook (NotebookLM)",
+            "note": "ارفع الدراسات كمصادر، وبعدين الصق البرومبت.",
+            "url": "https://notebooklm.google.com/"
+          }
+        ]
+      },
+      {
+        "type": "prompt",
+        "title": "البرومبت المستخدم في الفيديو",
+        "tool": "NotebookLM",
+        "variants": [
+          {
+            "label": "English",
+            "filename": "comparison-table-prompt-en.txt",
+            "text": "Create a comparative table for ALL studies in the provided sources.\n\nFor each study, extract and compare:\n1. Research Question / Objective\n2. Study Context / Setting\n3. Population / Unit of Analysis\n4. Methodology / Research Methods\n5. Key Variables / Concepts\n6. Comparison / Reference Group, if applicable\n7. Main Outcome / Conclusion\n8. Key Quantitative / Qualitative Results\n9. Limitations / Sources of Bias\n10. Contribution / Evidence Gaps\n\nRules:\n- Include ALL relevant studies.\n- Do not infer or fabricate missing information; use \"NR\" if not reported and \"N/A\" if not applicable.\n- Adapt the terminology to the discipline and research design.\n- Preserve important numerical results when available.\n- Cite every extracted item to its source.\n- Keep the table concise and easy to compare.\n- After the table, summarize the main similarities, differences, consistent findings, conflicting findings, limitations, and evidence gaps across the studies.\n\nWrite the output in English."
+          },
+          {
+            "label": "عربي",
+            "filename": "comparison-table-prompt-ar.txt",
+            "text": "أنشئ جدولًا مقارنًا يشمل جميع الدراسات الموجودة في المصادر المقدمة.\n\nلكل دراسة، استخرج وقارن العناصر التالية:\n1. سؤال البحث / الهدف\n2. سياق الدراسة / مكان إجرائها\n3. مجتمع الدراسة / وحدة التحليل\n4. المنهجية / طرق البحث\n5. المتغيرات / المفاهيم الرئيسية\n6. مجموعة المقارنة / المجموعة المرجعية، إن وجدت\n7. النتيجة الرئيسية / الاستنتاج\n8. أهم النتائج الكمية / النوعية\n9. القيود / مصادر التحيز\n10. الإضافة العلمية / فجوات الأدلة\n\nالقواعد:\n- قم بتضمين جميع الدراسات ذات الصلة.\n- لا تستنتج أو تختلق أي معلومات غير مذكورة؛ استخدم \"NR\" إذا لم يتم الإبلاغ عنها، و\"N/A\" إذا كان العنصر غير منطبق.\n- استخدم المصطلحات المناسبة للتخصص وتصميم الدراسة.\n- حافظ على النتائج الرقمية المهمة عند توفرها.\n- وثّق كل معلومة مستخرجة بمصدرها.\n- اجعل الجدول مختصرًا وسهل المقارنة.\n- بعد الجدول، لخّص أوجه التشابه والاختلاف، والنتائج المتسقة والمتعارضة، والقيود، وفجوات الأدلة بين الدراسات.\n\nاكتب المخرجات باللغة العربية."
+          }
+        ]
+      }
     ]
   },
   {
     "slug": "scispace-agent-guide",
-    "requested_file": ["space_lit"],
+    "requested_file": [
+      "space_lit"
+    ],
     "status": "published",
-    "published_at": "2026-10-25",
+    "published_at": "2026-10-24",
     "eyebrow": "PDF GUIDE · SCISPACE",
     "title": "دليل استخدام SciSpace Agent للبحث في الدراسات السابقة",
     "short_title": "دليل SciSpace",
     "description": "دليل PDF بالعربي لاستخدام SciSpace Agent، بنسختين: واحدة للكمبيوتر وواحدة مقاسها مناسب للموبايل.",
-    "tags": ["SciSpace", "دليل PDF", "دراسات سابقة"],
-    "video_url": "",
+    "tags": [
+      "SciSpace",
+      "دليل PDF",
+      "دراسات سابقة"
+    ],
+    "video_url": "https://www.facebook.com/reel/1343545544389820/",
     "blocks": [
-      { "type": "downloads", "title": "حمّل الدليل", "items": [
-        { "label": "نسخة الكمبيوتر", "file": "Desktop_Version_SciSpace_Agent_Guide_AR.pdf" },
-        { "label": "نسخة الموبايل", "file": "Mobile_Version_SciSpace_Agent_Guide_AR.pdf" }
-      ] }
+      {
+        "type": "downloads",
+        "title": "حمّل الدليل",
+        "items": [
+          {
+            "label": "نسخة الكمبيوتر",
+            "file": "Desktop_Version_SciSpace_Agent_Guide_AR.pdf"
+          },
+          {
+            "label": "نسخة الموبايل",
+            "file": "Mobile_Version_SciSpace_Agent_Guide_AR.pdf"
+          }
+        ]
+      }
     ]
   },
   {
     "slug": "scholarcy-guide",
-    "requested_file": ["scholarcy"],
+    "requested_file": [
+      "scholarcy"
+    ],
     "status": "published",
-    "published_at": "",
+    "published_at": "2026-11-21",
     "eyebrow": "PDF GUIDE · SCHOLARCY",
     "title": "دليل استخدام Scholarcy لتلخيص الأبحاث",
     "short_title": "دليل Scholarcy",
     "description": "دليل كامل لاستخدام Scholarcy، ومعاه أسئلة تلخيص البحث والحكم عليه قبل ما تقراه. بنسخة للكمبيوتر ونسخة للموبايل.",
-    "tags": ["Scholarcy", "دليل PDF", "تلخيص"],
-    "video_url": "",
+    "tags": [
+      "Scholarcy",
+      "دليل PDF",
+      "تلخيص"
+    ],
+    "video_url": "https://www.facebook.com/reel/1847865323206915/",
     "blocks": [
-      { "type": "downloads", "title": "حمّل الدليل", "items": [
-        { "label": "نسخة الكمبيوتر", "file": "" },
-        { "label": "نسخة الموبايل", "file": "" }
-      ] }
+      {
+        "type": "downloads",
+        "title": "حمّل الدليل",
+        "items": [
+          {
+            "label": "نسخة الكمبيوتر",
+            "file": "Laptop_Scholarcy_Guide_Dr_Ahmed_Abdou_A4.pdf"
+          },
+          {
+            "label": "نسخة الموبايل",
+            "file": "Mobile_Scholarcy_Guide_Dr_Ahmed_Abdou.pdf"
+          }
+        ]
+      }
     ]
   },
   {
     "slug": "reference-checklist",
-    "requested_file": ["check_list_ref"],
+    "requested_file": [
+      "check_list_ref"
+    ],
     "status": "published",
-    "published_at": "",
+    "published_at": "2026-10-09",
     "eyebrow": "CHECKLIST · REFERENCES",
     "title": "Checklist التحقق من المراجع",
     "short_title": "Checklist المراجع",
     "description": "قائمة مراجعة PDF تمشي عليها خطوة بخطوة علشان تتأكد إن كل مرجع في رسالتك سليم قبل التسليم.",
-    "tags": ["مراجع", "Checklist", "دليل PDF"],
-    "video_url": "",
+    "tags": [
+      "مراجع",
+      "Checklist",
+      "دليل PDF"
+    ],
+    "video_url": "https://www.facebook.com/reel/1436108775293328/",
     "blocks": [
-      { "type": "downloads", "title": "حمّل الـ Checklist", "items": [
-        { "label": "Checklist التحقق من المراجع (PDF)", "file": "" }
-      ] }
+      {
+        "type": "downloads",
+        "title": "حمّل الـ Checklist",
+        "items": [
+          {
+            "label": "Checklist التحقق من المراجع (PDF)",
+            "file": "Zotero-Reference-Checklist.pdf"
+          }
+        ]
+      }
     ]
   },
   {
     "slug": "5-ai-tools-for-researchers",
-    "requested_file": ["ai_tools"],
+    "requested_file": [
+      "ai_tools"
+    ],
     "status": "published",
-    "published_at": "2026-09-29",
+    "published_at": "2026-09-30",
     "eyebrow": "PDF GUIDE · AI TOOLS",
     "title": "أهم 5 أدوات ذكاء اصطناعي للباحثين، وإمتى تستخدم كل واحدة",
     "short_title": "دليل الـ 5 أدوات",
     "description": "دليل PDF مختصر بأهم 5 أدوات AI للباحثين، ولكل أداة إمتى تستخدمها في رحلة الرسالة.",
-    "tags": ["أدوات AI", "دليل PDF"],
-    "video_url": "",
+    "tags": [
+      "أدوات AI",
+      "دليل PDF"
+    ],
+    "video_url": "https://www.facebook.com/reel/2422989944775462/",
     "blocks": [
-      { "type": "downloads", "title": "حمّل الدليل", "items": [
-        { "label": "دليل أهم 5 أدوات AI للباحثين (PDF)", "file": "5-AI-Tools-Guide-AR.pdf" }
-      ] }
+      {
+        "type": "downloads",
+        "title": "حمّل الدليل",
+        "items": [
+          {
+            "label": "دليل أهم 5 أدوات AI للباحثين (PDF)",
+            "file": "5-AI-Tools-Guide-AR.pdf"
+          }
+        ]
+      }
     ]
   },
   {
     "slug": "elicit-vs-researchrabbit",
-    "requested_file": ["elicit-vs-rr"],
+    "requested_file": [
+      "elicit-vs-rr"
+    ],
     "status": "published",
-    "published_at": "2026-08-15",
+    "published_at": "2026-09-30",
     "eyebrow": "PDF GUIDE · ELICIT × RESEARCHRABBIT",
     "title": "الفرق بين Elicit وResearchRabbit، وإمتى تستخدم كل واحدة",
     "short_title": "Elicit أم ResearchRabbit",
     "description": "صفحتين PDF بيوضحوا الفرق بين Elicit وResearchRabbit، وإمتى تختار كل أداة وأنت بتدور على الدراسات السابقة.",
-    "tags": ["Elicit", "ResearchRabbit", "دليل PDF"],
-    "video_url": "",
+    "tags": [
+      "Elicit",
+      "ResearchRabbit",
+      "دليل PDF"
+    ],
+    "video_url": "https://www.facebook.com/reel/1076956924894408/",
     "blocks": [
-      { "type": "downloads", "title": "حمّل الدليل", "items": [
-        { "label": "Elicit vs ResearchRabbit (PDF، صفحتين)", "file": "Elicit-ResearchRabbit-Guide-AR-final.pdf" }
-      ] }
+      {
+        "type": "downloads",
+        "title": "حمّل الدليل",
+        "items": [
+          {
+            "label": "Elicit vs ResearchRabbit (PDF، صفحتين)",
+            "file": "Elicit-ResearchRabbit-Guide-AR-final.pdf"
+          }
+        ]
+      }
     ]
   }
 ]

@@ -26,9 +26,8 @@ function renderCard(item, root) {
   const icon = ({ prompt: 'pen-nib', guide: 'file-doc', tool: 'magnifying-glass' })[type];
   const assetBase = root.dataset.index.replace(/extras-index\.json(?:\?.*)?$/, '');
   const video = item.video_url
-    ? `<a class="video-link" href="${escapeHtml(item.video_url)}" ` +
-      'target="_blank" rel="noopener">\u0627\u0644\u0641\u064a\u062f\u064a\u0648 ' +
-      '\u2197</a>'
+    ? `<a class="button video-card-button" href="${escapeHtml(item.video_url)}" ` +
+      `target="_blank" rel="noopener" data-video-open data-video-url="${escapeHtml(item.video_url)}" data-video-title="${escapeHtml(item.short_title || item.title)}">\u25b6 \u0634\u0648\u0641 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</a>`
     : '';
   const title = escapeHtml(item.title);
   const url = escapeHtml(item.url);
@@ -90,6 +89,7 @@ function setupHub(root) {
   }
 
   input.addEventListener('input', applyFilters);
+  setupVideoInteractions(root);
   wireChips();
   loadHubIndex(root, list, chipBox, badge, () => {
     activeTag = '';
@@ -160,7 +160,8 @@ function loadHubIndex(root, list, chipBox, badge, onLoaded, onFailure) {
       const items = (data.items || []).slice().sort((a, b) =>
         (b.published_at || '').localeCompare(a.published_at || ''),
       );
-      list.innerHTML = items.map(item => renderCard(item, root)).join('');
+    list.innerHTML = items.map(item => renderCard(item, root)).join('');
+      setupVideoOpeners(root);
       if (badge) badge.textContent = `${items.length} \u0645\u0644\u062d\u0642`;
       chipBox.innerHTML = renderTagChips(items);
       onLoaded();
@@ -171,6 +172,66 @@ function loadHubIndex(root, list, chipBox, badge, onLoaded, onFailure) {
 function setupExtra(root) {
   root.querySelectorAll('[data-prompt]').forEach(setupPrompt);
   root.querySelectorAll('[data-download-prompt]').forEach(setupDownload);
+  setupVideoInteractions(root);
+}
+
+function createVideoIframe(url, title) {
+  const iframe = document.createElement('iframe');
+  iframe.width = '360';
+  iframe.height = '640';
+  iframe.loading = 'lazy';
+  iframe.allowFullscreen = true;
+  iframe.allow = 'autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share';
+  iframe.title = title;
+  iframe.setAttribute('frameborder', '0');
+  iframe.setAttribute('scrolling', 'no');
+  iframe.src = `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(url)}&show_text=false&width=360&t=0&autoplay=1`;
+  return iframe;
+}
+
+function setupVideoOpeners(scope) {
+  scope.querySelectorAll('[data-video-open]').forEach(button => {
+    if (button.dataset.videoWired) return;
+    button.dataset.videoWired = 'true';
+    button.addEventListener('click', event => {
+      const modal = scope.querySelector('[data-video-modal]');
+      if (!modal) return;
+      event.preventDefault();
+      const frame = modal.querySelector('[data-video-modal-frame]');
+      frame.replaceChildren(createVideoIframe(button.dataset.videoUrl, button.dataset.videoTitle));
+      modal.querySelector('[data-video-extra]').href = button.closest('.extra-card')?.querySelector('h3 a')?.href || '#';
+      modal.__returnFocus = button;
+      modal.showModal();
+      modal.querySelector('[data-video-close]').focus();
+    });
+  });
+}
+
+function setupVideoInteractions(scope) {
+  scope.querySelectorAll('[data-video-play]').forEach(poster => {
+    poster.addEventListener('click', event => {
+      event.preventDefault();
+      const frame = poster.closest('[data-video-frame]');
+      const iframe = createVideoIframe(poster.dataset.videoUrl, poster.dataset.videoTitle);
+      poster.replaceWith(iframe);
+      frame.classList.add('is-playing');
+    });
+  });
+  const modal = scope.querySelector('[data-video-modal]');
+  if (!modal) return;
+  setupVideoOpeners(scope);
+  const frame = modal.querySelector('[data-video-modal-frame]');
+  const close = () => {
+    if (modal.open) modal.close();
+    frame.replaceChildren();
+    if (modal.__returnFocus?.isConnected) modal.__returnFocus.focus();
+  };
+  modal.querySelector('[data-video-close]').addEventListener('click', close);
+  modal.addEventListener('click', event => { if (event.target === modal) close(); });
+  modal.addEventListener('close', () => {
+    frame.replaceChildren();
+    if (modal.__returnFocus?.isConnected) modal.__returnFocus.focus();
+  });
 }
 
 function setupPrompt(prompt) {

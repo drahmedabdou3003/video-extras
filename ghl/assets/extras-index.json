@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-07T20:38:05.717Z",
-  "count": 9,
+  "generated_at": "2026-12-07T20:54:21.422Z",
+  "count": 8,
   "items": [
     {
-      "slug": "pdf24-guide",
-      "url": "https://resources.ahmedabdou.net/pdf24-guide",
-      "title": "PDF24: كل اللي محتاجه للتعامل مع ملفات الـ PDF في مكان واحد",
-      "short_title": "دليل PDF24",
-      "eyebrow": "PDF24 · FREE TOOL",
-      "description": "برنامج مجاني بيحل أغلب مشاكل الباحثين مع ملفات الـ PDF: OCR، تحويل لـ Word، دمج، ضغط، استخراج صور وصفحات، ومقارنة نسختين من الرسالة.",
+      "slug": "scholarcy-guide",
+      "url": "https://resources.ahmedabdou.net/scholarcy-guide",
+      "title": "دليل استخدام Scholarcy لتلخيص الأبحاث",
+      "short_title": "دليل Scholarcy",
+      "eyebrow": "PDF GUIDE · SCHOLARCY",
+      "description": "دليل كامل لاستخدام Scholarcy، ومعاه أسئلة تلخيص البحث والحكم عليه قبل ما تقراه. بنسخة للكمبيوتر ونسخة للموبايل.",
       "tags": [
-        "PDF24",
-        "OCR",
-        "أدوات مجانية"
+        "Scholarcy",
+        "دليل PDF",
+        "تلخيص"
       ],
-      "video_url": "",
-      "published_at": "2026-11-30",
-      "type": "tool"
+      "video_url": "https://www.facebook.com/reel/1847865323206915/",
+      "published_at": "2026-11-21",
+      "type": "guide"
     },
     {
       "slug": "rank-papers-prompt",
@@ -30,7 +30,7 @@
         "Scopus",
         "برومبت"
       ],
-      "video_url": "",
+      "video_url": "https://www.facebook.com/reel/2072294943486152/",
       "published_at": "2026-11-07",
       "type": "prompt"
     },
@@ -46,8 +46,8 @@
         "دليل PDF",
         "دراسات سابقة"
       ],
-      "video_url": "",
-      "published_at": "2026-10-25",
+      "video_url": "https://www.facebook.com/reel/1343545544389820/",
+      "published_at": "2026-10-24",
       "type": "guide"
     },
     {
@@ -62,9 +62,25 @@
         "Claude",
         "فجوة بحثية"
       ],
-      "video_url": "",
+      "video_url": "https://www.facebook.com/reel/1105890905491874/",
       "published_at": "2026-10-17",
       "type": "prompt"
+    },
+    {
+      "slug": "reference-checklist",
+      "url": "https://resources.ahmedabdou.net/reference-checklist",
+      "title": "Checklist التحقق من المراجع",
+      "short_title": "Checklist المراجع",
+      "eyebrow": "CHECKLIST · REFERENCES",
+      "description": "قائمة مراجعة PDF تمشي عليها خطوة بخطوة علشان تتأكد إن كل مرجع في رسالتك سليم قبل التسليم.",
+      "tags": [
+        "مراجع",
+        "Checklist",
+        "دليل PDF"
+      ],
+      "video_url": "https://www.facebook.com/reel/1436108775293328/",
+      "published_at": "2026-10-09",
+      "type": "guide"
     },
     {
       "slug": "notebooklm-comparison-table",
@@ -78,8 +94,8 @@
         "دراسات سابقة",
         "برومبت"
       ],
-      "video_url": "",
-      "published_at": "2026-10-04",
+      "video_url": "https://www.facebook.com/reel/1413795960277220/",
+      "published_at": "2026-10-03",
       "type": "prompt"
     },
     {
@@ -93,8 +109,8 @@
         "أدوات AI",
         "دليل PDF"
       ],
-      "video_url": "",
-      "published_at": "2026-09-29",
+      "video_url": "https://www.facebook.com/reel/2422989944775462/",
+      "published_at": "2026-09-30",
       "type": "guide"
     },
     {
@@ -109,40 +125,8 @@
         "ResearchRabbit",
         "دليل PDF"
       ],
-      "video_url": "",
-      "published_at": "2026-08-15",
-      "type": "guide"
-    },
-    {
-      "slug": "scholarcy-guide",
-      "url": "https://resources.ahmedabdou.net/scholarcy-guide",
-      "title": "دليل استخدام Scholarcy لتلخيص الأبحاث",
-      "short_title": "دليل Scholarcy",
-      "eyebrow": "PDF GUIDE · SCHOLARCY",
-      "description": "دليل كامل لاستخدام Scholarcy، ومعاه أسئلة تلخيص البحث والحكم عليه قبل ما تقراه. بنسخة للكمبيوتر ونسخة للموبايل.",
-      "tags": [
-        "Scholarcy",
-        "دليل PDF",
-        "تلخيص"
-      ],
-      "video_url": "",
-      "published_at": "",
-      "type": "guide"
-    },
-    {
-      "slug": "reference-checklist",
-      "url": "https://resources.ahmedabdou.net/reference-checklist",
-      "title": "Checklist التحقق من المراجع",
-      "short_title": "Checklist المراجع",
-      "eyebrow": "CHECKLIST · REFERENCES",
-      "description": "قائمة مراجعة PDF تمشي عليها خطوة بخطوة علشان تتأكد إن كل مرجع في رسالتك سليم قبل التسليم.",
-      "tags": [
-        "مراجع",
-        "Checklist",
-        "دليل PDF"
-      ],
-      "video_url": "",
-      "published_at": "",
+      "video_url": "https://www.facebook.com/reel/1076956924894408/",
+      "published_at": "2026-09-30",
       "type": "guide"
     }
   ]

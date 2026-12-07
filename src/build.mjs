@@ -174,9 +174,7 @@ function renderExtraCard(extra) {
   const searchTerms = [extra.title, extra.description, ...(extra.tags || [])];
   const type = extraType(extra);
   const videoLink = extra.video_url
-    ? `<a class="video-link" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener">
-        \u0627\u0644\u0641\u064a\u062f\u064a\u0648 <span aria-hidden="true">\u2197</span>
-      </a>`
+    ? `<a class="button video-card-button" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener" data-video-open data-video-url="${escapeHtml(extra.video_url)}" data-video-title="${escapeHtml(extra.short_title || extra.title)}">\u25b6 \u0634\u0648\u0641 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</a>`
     : '';
 
   return `<article class="extra-card type-${type}"
@@ -280,7 +278,8 @@ function renderHubPage() {
           autocomplete="off">
         ${renderTagChips()}
       </div>
-      <div class="card-grid" id="extra-list">${extras.map(renderExtraCard).join('')}</div>
+    <div class="card-grid" id="extra-list">${extras.map(renderExtraCard).join('')}</div>
+      ${renderVideoModal()}
       <p class="empty-state" hidden>
         ${'\u0645\u0641\u064a\u0634 \u0645\u0644\u062d\u0642\u0627\u062a'}
         ${'\u0645\u0637\u0627\u0628\u0642\u0629 \u0644\u0628\u062d\u062b\u0643.'}
@@ -456,7 +455,7 @@ async function renderBlock(block, extra) {
 }
 
 function createExtraJsonLd(extra) {
-  return {
+  const data = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: extra.title,
@@ -469,19 +468,39 @@ function createExtraJsonLd(extra) {
       url: canonical(hubPath),
     },
   };
+  if (extra.video_url) data.video = {
+    '@type': 'VideoObject',
+    name: extra.title,
+    description: extra.description,
+    uploadDate: extra.published_at,
+    embedUrl: facebookEmbedUrl(extra.video_url),
+    contentUrl: extra.video_url,
+    thumbnailUrl: `${site.ghl?.asset_base || site.base_url}/brand/cap-navy.svg`,
+  };
+  return data;
 }
 
-function renderVideoCard(extra) {
+function facebookEmbedUrl(url) {
+  return `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(url)}&show_text=false&width=360&t=0`;
+}
+
+function renderVideoPoster(extra, className = '') {
   if (!extra.video_url) return '';
-  return `<a class="video-card" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener">
-    <span><strong>${[
-      '\u0634\u0648\u0641 \u0627\u0644\u0641\u064a\u062f\u064a\u0648',
-      '\u0639\u0644\u0649 \u0641\u064a\u0633\u0628\u0648\u0643',
-    ].join(' ')}</strong>
-      <small>${'\u0627\u0641\u062a\u062d \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0641\u064a'}
-        ${'\u0639\u0644\u0627\u0645\u0629 \u062c\u062f\u064a\u062f\u0629'} \u2197</small>
-    </span>
-  </a>`;
+  const title = extra.short_title || extra.title;
+  return `<div class="video-frame ${className}" data-video-frame>
+    <a class="video-poster" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener" data-video-play data-video-url="${escapeHtml(extra.video_url)}" data-video-title="${escapeHtml(title)}" aria-label="\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: ${escapeHtml(title)}">
+      <span class="play-disc" aria-hidden="true">\u25b6</span><span>\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</span>
+    </a>
+    <a class="video-external" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener">\u0634\u0648\u0641 \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0639\u0644\u0649 \u0641\u064a\u0633\u0628\u0648\u0643 \u2197</a>
+  </div>`;
+}
+
+function renderVideoModal() {
+  return `<dialog class="video-modal" data-video-modal aria-label="Facebook video">
+    <button class="video-modal-close" type="button" data-video-close aria-label="Close">\u00d7</button>
+    <div class="video-modal-frame" data-video-modal-frame></div>
+    <a class="video-modal-extra" data-video-extra href="#">\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u0644\u062d\u0642</a>
+  </dialog>`;
 }
 
 function renderCourseCta() {
@@ -500,13 +519,15 @@ async function renderExtraPage(extra) {
   const blocks = await Promise.all((extra.blocks || []).map(block => renderBlock(block, extra)));
   const body = `${renderBreadcrumb(extra.short_title)}
     <section class="hero extra-hero type-${extraType(extra)}" data-theme="ink">
-      ${renderTypeBadge(extraType(extra))}
-      <p class="eyebrow">${escapeHtml(extra.eyebrow)}</p>
-      <h1>${renderHeadline(extra.title)}</h1>
-      <p class="lede">${escapeHtml(extra.description)}</p>
-      <div class="tag-list">${renderTags(extra)}</div>
+      <div class="extra-hero-copy">
+        ${renderTypeBadge(extraType(extra))}
+        <p class="eyebrow">${escapeHtml(extra.eyebrow)}</p>
+        <h1>${renderHeadline(extra.title)}</h1>
+        <p class="lede">${escapeHtml(extra.description)}</p>
+        <div class="tag-list">${renderTags(extra)}</div>
+      </div>
+      ${renderVideoPoster(extra, 'hero-video')}
     </section>
-    ${renderVideoCard(extra)}
     <div class="article-content">${blocks.join('')}</div>
     ${renderCourseCta()}`;
 

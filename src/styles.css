@@ -119,7 +119,25 @@ input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visibl
 .type-guide .icon-tile { background: var(--tint); }
 .type-tool .icon-tile { background: var(--soft); }
 .extra-card .type-badge { margin: 10px 0 3px; }
-.video-link { font-size: 14px; font-weight: 600; }
+.video-card-button { min-height: 44px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); }
+.video-card-button:hover { border-color: var(--navy); background: var(--soft); color: var(--ink); }
+.extra-hero { display: grid; grid-template-columns: minmax(0, 1fr) 300px; align-items: center; gap: 36px; }
+.extra-hero-copy { min-width: 0; }
+.hero-video { width: 300px; justify-self: start; }
+.video-frame { display: grid; justify-items: center; gap: 8px; width: 100%; direction: ltr; }
+.video-poster, .video-frame iframe { display: flex; width: 100%; aspect-ratio: 9 / 16; align-items: center; justify-content: center; overflow: hidden; border: 6px solid var(--navy2); border-radius: 22px; background: var(--navy2); box-shadow: 0 12px 32px rgba(0,0,0,.22); color: var(--on-dark); }
+.video-poster { flex-direction: column; gap: 13px; font-size: 17px; font-weight: 700; text-decoration: none; }
+.video-poster:hover { color: var(--on-dark); text-decoration: none; }
+.play-disc { display: grid; width: 72px; height: 72px; place-items: center; padding-left: 5px; border-radius: 50%; background: var(--acc); color: var(--navy); font-size: 28px; }
+.video-frame iframe { display: block; height: auto; padding: 0; }
+.video-frame.is-playing iframe { height: auto; }
+.video-external { color: var(--acc); font-size: 14px; font-weight: 600; }
+.video-modal { position: fixed; inset: 50% auto auto 50%; width: min(94vw, 430px); max-width: none; max-height: 94vh; overflow: visible; padding: 20px; transform: translate(-50%, -50%); border: 0; border-radius: 18px; background: var(--navy); color: var(--on-dark); }
+.video-modal::backdrop { background: color-mix(in srgb, var(--navy) 70%, transparent); }
+.video-modal-close { position: absolute; z-index: 1; top: 4px; left: 4px; display: grid; width: 44px; height: 44px; place-items: center; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; font-size: 30px; line-height: 1; }
+.video-modal-frame { display: flex; justify-content: center; height: min(80vh, 640px); aspect-ratio: 9 / 16; margin: 0 auto 10px; overflow: hidden; border: 6px solid var(--navy2); border-radius: 22px; background: var(--navy2); box-shadow: 0 12px 32px rgba(0,0,0,.22); }
+.video-modal-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-modal-extra { display: block; color: var(--acc); font-weight: 600; text-align: center; }
 .extra-card h3 { margin: 4px 0 9px; color: var(--ink); font-size: 22px; font-weight: 700; line-height: 1.4; }
 .extra-card h3 a { color: var(--ink); }
 .card-description { margin: 0 0 12px; color: var(--ink); font-size: 17px; line-height: 1.75; }
@@ -189,7 +207,6 @@ input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visibl
 .download-row small { color: var(--light); direction: ltr; font-size: 14px; text-align: right; }
 .download-row.disabled { background: var(--soft); color: var(--ink2); }
 .download-row.disabled span:last-child { font-size: 15px; }
-.video-card { display: flex; align-items: center; gap: 14px; margin: 22px 0; padding: 16px; border: 2px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); }
 .course-cta { position: relative; isolation: isolate; overflow: hidden; margin-top: 38px; padding: 28px; border: 0; border-radius: 22px; background: var(--navy); color: var(--on-dark); }
 .course-cta::after { position: absolute; z-index: -1; top: 0; inset-inline-end: 12px; width: 160px; height: 120px; background: url("/assets/brand/cap-champagne.svg") center / contain no-repeat; opacity: .06; content: ""; pointer-events: none; }
 .course-cta h2 { margin-bottom: 8px; color: var(--on-dark); }
@@ -198,6 +215,7 @@ input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visibl
 .course-cta .eyebrow { color: var(--acc); }
 .course-cta .aa-two .lt { color: var(--acc); }
 @media (max-width: 850px) { .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .site-header { padding-inline: 18px; } }
+@media (max-width: 899px) { .extra-hero { grid-template-columns: minmax(0, 1fr); gap: 24px; } .hero-video { width: min(300px, 100%); justify-self: center; } }
 @media (max-width: 560px) {
   :root { font-size: 17px; }
   .container { padding-inline: 18px; }
@@ -217,4 +235,5 @@ input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visibl
   .brand-name { font-size: 14px; }
   .brand-ar { font-size: 12px; }
   .brand-link { display: none; }
+  .video-modal { width: min(94vw, 360px); padding: 14px; }
 }
