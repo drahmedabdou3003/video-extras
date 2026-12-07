@@ -55,7 +55,7 @@
       })
       .catch(function () {
         el.innerHTML = '<p style="padding:32px;text-align:center;font-family:sans-serif">' +
-          '<a href="/video-extras">كل الملحقات</a></p>';
+          '<a href="/video-extras">\u0643\u0644 \u0627\u0644\u0645\u0644\u062d\u0642\u0627\u062a</a></p>';
       });
   }
 
