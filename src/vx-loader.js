@@ -39,7 +39,7 @@
     if (el.getAttribute('data-vx-mounted')) return;
     el.setAttribute('data-vx-mounted', '1');
     var page = el.getAttribute('data-vx-page') ||
-      location.pathname.replace(/^/+|/+$/g, '').split('/').pop() || 'video-extras';
+      location.pathname.replace(/^\/+|\/+$/g, '').split('/').pop() || 'video-extras';
     fetch(base + '/pages/' + encodeURIComponent(page) + '.html?v=' + bucket)
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (html) {
