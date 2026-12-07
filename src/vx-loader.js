@@ -15,6 +15,26 @@
     document.head.appendChild(js);
   }
 
+  function applySeo(el) {
+    var t = el.querySelector('template[data-vx-seo]');
+    if (!t) return;
+    var title = t.getAttribute('data-title');
+    var desc = t.getAttribute('data-description');
+    if (title && !document.title.trim()) document.title = title;
+    if (desc && !document.querySelector('meta[name="description"]')) {
+      var m = document.createElement('meta');
+      m.name = 'description'; m.content = desc;
+      document.head.appendChild(m);
+    }
+  }
+
+  function hideEmptySections() {
+    document.querySelectorAll('.c-section').forEach(function (s) {
+      if (s.querySelector('[data-vx-page], img, iframe, video, form')) return;
+      if (!s.textContent.trim()) s.style.display = 'none';
+    });
+  }
+
   function mount(el) {
     if (el.getAttribute('data-vx-mounted')) return;
     el.setAttribute('data-vx-mounted', '1');
@@ -23,6 +43,8 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (html) {
         el.innerHTML = html.replace(/<script\b(?![^>]*application\/ld\+json)[^>]*>[\s\S]*?<\/script>/gi, '');
+        applySeo(el);
+        hideEmptySections();
         loadVx();
       })
       .catch(function () {

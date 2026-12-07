@@ -284,8 +284,10 @@ async function writePage(name, extra, kind) {
     'utf8',
   );
   await mkdir(path.join(output, 'assets/pages'), { recursive: true });
-  await writeFile(path.join(output, 'assets/pages', `${name}.html`), snippet, 'utf8');
-  return { name, snippet, row: buildSeoRow(name, extra, snippet) };
+  const row = buildSeoRow(name, extra, snippet);
+  const seo = `<template data-vx-seo data-title="${escapeHtml(row[2])}" data-description="${escapeHtml(row[3])}"></template>`;
+  await writeFile(path.join(output, 'assets/pages', `${name}.html`), seo + snippet, 'utf8');
+  return { name, snippet, row };
 }
 
 async function writePreviews(pages) {
