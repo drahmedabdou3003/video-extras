@@ -80,9 +80,9 @@ function rewriteLinks(html) {
       (_, slug) => `href="${siteUrl}/${slug}"`)
     .replace(/href="\/"/g, `href="${siteUrl}/video-extras"`)
     .replace(/href="\/([a-z0-9-]+)\/([^\"]+)" download/g,
-      (_, slug, filename) =>
-        `href="#" data-filename="${escapeHtml(filename)}" ` +
-        'data-download-prompt')
+      (_, slug, filename) => /\.txt$/i.test(filename)
+        ? `href="#" data-filename="${escapeHtml(filename)}" data-download-prompt`
+        : `href="${assetBase}/files/${filename}" target="_blank" rel="noopener" download`)
     .replace(/href="\/files\/([^\"]+)" download/g,
       (_, filename) => `href="${assetBase}/files/${filename}" download`);
 }
