@@ -71,16 +71,36 @@ function renderMeta(title, description, pagePath) {
 
 function renderHeader() {
   return `<header class="site-header">
-    <a class="brand-lockup" href="${escapeHtml(site.brand_url)}">
-      <img class="brand-logo" src="/assets/brand/cap-navy.svg" alt="">
-      <span class="brand-rule" aria-hidden="true"></span>
-      <span class="brand-names">
-        <span class="brand-name">${escapeHtml(site.brand)}</span>
-        <span class="brand-ar">${escapeHtml(site.brand_ar)}</span>
-      </span>
-      <span class="brand-link">${escapeHtml(site.brand_link)}</span>
-    </a>
+    <div class="header-row">
+      <a class="brand-lockup" href="${escapeHtml(site.brand_url)}">
+        <img class="brand-logo" src="/assets/brand/cap-navy.svg" alt="">
+        <span class="brand-rule" aria-hidden="true"></span>
+        <span class="brand-names">
+          <span class="brand-name">${escapeHtml(site.brand)}</span>
+          <span class="brand-ar">${escapeHtml(site.brand_ar)}</span>
+        </span>
+      </a>
+      <a class="brand-link" href="${escapeHtml(site.brand_url)}">${escapeHtml(site.brand_link)}</a>
+    </div>
   </header>`;
+}
+
+function extraType(extra) {
+  if ((extra.blocks || []).some(block => block.type === 'prompt')) return 'prompt';
+  if ((extra.blocks || []).some(block => block.type === 'downloads')) return 'guide';
+  return 'tool';
+}
+
+function typeLabel(type) {
+  return ({ prompt: '\u0628\u0631\u0648\u0645\u0628\u062a', guide: '\u062f\u0644\u064a\u0644 PDF', tool: '\u0623\u062f\u0627\u0629' })[type];
+}
+
+function typeIcon(type) {
+  return ({ prompt: 'pen-nib', guide: 'file-doc', tool: 'magnifying-glass' })[type];
+}
+
+function renderTypeBadge(type) {
+  return `<span class="type-badge type-${type}">${typeLabel(type)}</span>`;
 }
 
 function renderFooter() {
@@ -152,25 +172,27 @@ function getTagCounts() {
 
 function renderExtraCard(extra) {
   const searchTerms = [extra.title, extra.description, ...(extra.tags || [])];
+  const type = extraType(extra);
   const videoLink = extra.video_url
     ? `<a class="video-link" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener">
         \u0627\u0644\u0641\u064a\u062f\u064a\u0648 <span aria-hidden="true">\u2197</span>
       </a>`
     : '';
 
-  return `<article class="extra-card"
+  return `<article class="extra-card type-${type}"
       data-search="${escapeHtml(searchTerms.join(' ').toLocaleLowerCase())}"
       data-tags="${escapeHtml((extra.tags || []).join('|'))}">
+    ${renderIcon(typeIcon(type))}
+    ${renderTypeBadge(type)}
     ${videoLink}
     <p class="eyebrow">${escapeHtml(extra.eyebrow)}</p>
     <h3><a href="/${escapeHtml(extra.slug)}/">${escapeHtml(extra.title)}</a></h3>
     <p class="card-description">${escapeHtml(extra.description)}</p>
     <div class="tag-list">${renderTags(extra)}</div>
-    <a class="button button-outline" href="/${escapeHtml(extra.slug)}/">
+    <a class="button" href="/${escapeHtml(extra.slug)}/">
       \u0627\u0641\u062a\u062d \u0627\u0644\u0645\u0644\u062d\u0642
       <span aria-hidden="true">\u2190</span>
     </a>
-    <code class="path">/${escapeHtml(extra.slug)}/</code>
   </article>`;
 }
 
@@ -226,7 +248,7 @@ function createHubJsonLd() {
 function renderHubPage() {
   const hub = site.hub;
   const body = `${renderBreadcrumb()}
-    <section class="hero">
+    <section class="hero" data-theme="ink">
       <p class="eyebrow">${escapeHtml(hub.eyebrow)}</p>
       <h1>${renderHeadline(hub.title)}</h1>
       <p class="lede">${escapeHtml(hub.subtitle)}</p>
@@ -350,7 +372,7 @@ function renderPromptVariant(variant, index, extra, tool) {
         \u0627\u0646\u0633\u062e \u0627\u0644\u0628\u0631\u0648\u0645\u0628\u062a
       </button>
       <a class="button button-outline" href="/${escapeHtml(extra.slug)}/${escapeHtml(variant.filename)}" download>
-        \u062d\u0645\u0651\u0644 \u0643\u0645\u0644\u0641 .txt
+        \u062d\u0645\u0651\u0644 \u0643\u0645\u0644\u0641 <bdi dir="ltr">.txt</bdi>
       </a>
     </div>
     <span class="copy-status" aria-live="polite"></span>
@@ -477,7 +499,8 @@ function renderCourseCta() {
 async function renderExtraPage(extra) {
   const blocks = await Promise.all((extra.blocks || []).map(block => renderBlock(block, extra)));
   const body = `${renderBreadcrumb(extra.short_title)}
-    <section class="hero extra-hero">
+    <section class="hero extra-hero type-${extraType(extra)}" data-theme="ink">
+      ${renderTypeBadge(extraType(extra))}
       <p class="eyebrow">${escapeHtml(extra.eyebrow)}</p>
       <h1>${renderHeadline(extra.title)}</h1>
       <p class="lede">${escapeHtml(extra.description)}</p>

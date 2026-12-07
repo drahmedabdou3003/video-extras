@@ -20,8 +20,11 @@ function escapeHtml(value) {
   })[char]);
 }
 
-function renderCard(item) {
+function renderCard(item, root) {
   const tags = item.tags || [];
+  const type = item.type || 'tool';
+  const icon = ({ prompt: 'pen-nib', guide: 'file-doc', tool: 'magnifying-glass' })[type];
+  const assetBase = root.dataset.index.replace(/extras-index\.json(?:\?.*)?$/, '');
   const video = item.video_url
     ? `<a class="video-link" href="${escapeHtml(item.video_url)}" ` +
       'target="_blank" rel="noopener">\u0627\u0644\u0641\u064a\u062f\u064a\u0648 ' +
@@ -37,16 +40,18 @@ function renderCard(item) {
     `<span class="tag">${escapeHtml(tag)}</span>`,
   ).join('');
   const chips = escapeHtml(tags.join('|'));
-  return `<article class="extra-card" data-search="${terms}" ` +
-    `data-tags="${chips}">${video}` +
+  const typeLabels = { prompt: '\u0628\u0631\u0648\u0645\u0628\u062a', guide: '\u062f\u0644\u064a\u0644 PDF', tool: '\u0623\u062f\u0627\u0629' };
+  return `<article class="extra-card type-${type}" data-search="${terms}" ` +
+    `data-tags="${chips}"><span class="icon-tile"><img src="${assetBase}brand/${icon}.svg" alt="" loading="lazy"></span>` +
+    `<span class="type-badge type-${type}">${typeLabels[type] || typeLabels.tool}</span>${video}` +
     `<p class="eyebrow">${escapeHtml(item.eyebrow)}</p>` +
     `<h3><a href="${url}">${title}</a></h3>` +
     `<p class="card-description">${description}</p>` +
     `<div class="tag-list">${tagList}</div>` +
-    `<a class="button button-outline" href="${url}">` +
+    `<a class="button" href="${url}">` +
     '\u0627\u0641\u062a\u062d \u0627\u0644\u0645\u0644\u062d\u0642 ' +
     '\u2190</a>' +
-    `<code class="path">/${escapeHtml(item.slug)}</code></article>`;
+    '</article>';
 }
 
 function setupHub(root) {
@@ -155,7 +160,7 @@ function loadHubIndex(root, list, chipBox, badge, onLoaded, onFailure) {
       const items = (data.items || []).slice().sort((a, b) =>
         (b.published_at || '').localeCompare(a.published_at || ''),
       );
-      list.innerHTML = items.map(renderCard).join('');
+      list.innerHTML = items.map(item => renderCard(item, root)).join('');
       if (badge) badge.textContent = `${items.length} \u0645\u0644\u062d\u0642`;
       chipBox.innerHTML = renderTagChips(items);
       onLoaded();

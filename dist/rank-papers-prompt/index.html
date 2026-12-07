@@ -13,15 +13,17 @@
   </head>
   <body>
     <header class="site-header">
-    <a class="brand-lockup" href="https://academy.ahmedabdou.net">
-      <img class="brand-logo" src="/assets/brand/cap-navy.svg" alt="">
-      <span class="brand-rule" aria-hidden="true"></span>
-      <span class="brand-names">
-        <span class="brand-name">Dr Ahmed Abdou Academy</span>
-        <span class="brand-ar">أكاديمية د. أحمد عبده</span>
-      </span>
-      <span class="brand-link">academy.ahmedabdou.net</span>
-    </a>
+    <div class="header-row">
+      <a class="brand-lockup" href="https://academy.ahmedabdou.net">
+        <img class="brand-logo" src="/assets/brand/cap-navy.svg" alt="">
+        <span class="brand-rule" aria-hidden="true"></span>
+        <span class="brand-names">
+          <span class="brand-name">Dr Ahmed Abdou Academy</span>
+          <span class="brand-ar">أكاديمية د. أحمد عبده</span>
+        </span>
+      </a>
+      <a class="brand-link" href="https://academy.ahmedabdou.net">academy.ahmedabdou.net</a>
+    </div>
   </header>
     <main class="container narrow"><nav class="breadcrumbs" aria-label="Breadcrumb">
     <a href="/">الرئيسية</a>
@@ -29,7 +31,8 @@
     <a href="/video-extras/">ملحقات الفيديوهات</a>
     <span aria-hidden="true">›</span><span aria-current="page">برومبت ترتيب الأبحاث</span>
   </nav>
-    <section class="hero extra-hero">
+    <section class="hero extra-hero type-prompt" data-theme="ink">
+      <span class="type-badge type-prompt">برومبت</span>
       <p class="eyebrow">PROMPT · CLAUDE</p>
       <h1><span class="aa-two">رتّب أبحاثك حسب رسالتك إنت ببرومبت واحد</span></h1>
       <p class="lede">نزّل الأبحاث بالملخصات من Scopus أو PubMed، وخلّي Claude يرتبها حسب أولويتها لرسالتك في ملف Excel، من غير ما يحذف ولا بحث.</p>
@@ -105,7 +108,7 @@
         انسخ البرومبت
       </button>
       <a class="button button-outline" href="/rank-papers-prompt/rank-papers-prompt-ar.txt" download>
-        حمّل كملف .txt
+        حمّل كملف <bdi dir="ltr">.txt</bdi>
       </a>
     </div>
     <span class="copy-status" aria-live="polite"></span>
@@ -141,7 +144,7 @@ Your task:
         انسخ البرومبت
       </button>
       <a class="button button-outline" href="/rank-papers-prompt/rank-papers-prompt-en.txt" download>
-        حمّل كملف .txt
+        حمّل كملف <bdi dir="ltr">.txt</bdi>
       </a>
     </div>
     <span class="copy-status" aria-live="polite"></span>

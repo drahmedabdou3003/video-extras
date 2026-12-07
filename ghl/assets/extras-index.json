@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:41:42.956Z",
+  "generated_at": "2026-12-07T20:38:05.717Z",
   "count": 9,
   "items": [
     {
@@ -15,7 +15,8 @@
         "أدوات مجانية"
       ],
       "video_url": "",
-      "published_at": "2026-11-30"
+      "published_at": "2026-11-30",
+      "type": "tool"
     },
     {
       "slug": "rank-papers-prompt",
@@ -30,7 +31,8 @@
         "برومبت"
       ],
       "video_url": "",
-      "published_at": "2026-11-07"
+      "published_at": "2026-11-07",
+      "type": "prompt"
     },
     {
       "slug": "scispace-agent-guide",
@@ -45,7 +47,8 @@
         "دراسات سابقة"
       ],
       "video_url": "",
-      "published_at": "2026-10-25"
+      "published_at": "2026-10-25",
+      "type": "guide"
     },
     {
       "slug": "research-gap-prompts",
@@ -60,7 +63,8 @@
         "فجوة بحثية"
       ],
       "video_url": "",
-      "published_at": "2026-10-17"
+      "published_at": "2026-10-17",
+      "type": "prompt"
     },
     {
       "slug": "notebooklm-comparison-table",
@@ -75,7 +79,8 @@
         "برومبت"
       ],
       "video_url": "",
-      "published_at": "2026-10-04"
+      "published_at": "2026-10-04",
+      "type": "prompt"
     },
     {
       "slug": "5-ai-tools-for-researchers",
@@ -89,7 +94,8 @@
         "دليل PDF"
       ],
       "video_url": "",
-      "published_at": "2026-09-29"
+      "published_at": "2026-09-29",
+      "type": "guide"
     },
     {
       "slug": "elicit-vs-researchrabbit",
@@ -104,7 +110,8 @@
         "دليل PDF"
       ],
       "video_url": "",
-      "published_at": "2026-08-15"
+      "published_at": "2026-08-15",
+      "type": "guide"
     },
     {
       "slug": "scholarcy-guide",
@@ -119,7 +126,8 @@
         "تلخيص"
       ],
       "video_url": "",
-      "published_at": ""
+      "published_at": "",
+      "type": "guide"
     },
     {
       "slug": "reference-checklist",
@@ -134,7 +142,8 @@
         "دليل PDF"
       ],
       "video_url": "",
-      "published_at": ""
+      "published_at": "",
+      "type": "guide"
     }
   ]
 }

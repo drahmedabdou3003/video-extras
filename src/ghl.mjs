@@ -195,6 +195,12 @@ async function prepareOutput() {
   }
 }
 
+function classifyExtra(extra) {
+  if ((extra.blocks || []).some(block => block.type === 'prompt')) return 'prompt';
+  if ((extra.blocks || []).some(block => block.type === 'downloads')) return 'guide';
+  return 'tool';
+}
+
 function buildIndex() {
   return {
     generated_at: new Date().toISOString(),
@@ -209,6 +215,7 @@ function buildIndex() {
       tags: extra.tags || [],
       video_url: extra.video_url || '',
       published_at: extra.published_at || '',
+      type: classifyExtra(extra),
     })),
   };
 }
@@ -243,10 +250,11 @@ function makeSnippet(name, html, kind) {
   const rootAttrs = kind === 'hub'
     ? `data-vx="hub" data-index="${assetBase}/extras-index.json"`
     : 'data-vx="extra"';
+  const header = `<header class="site-header"><div class="header-row"><a class="brand-lockup" href="${escapeHtml(site.brand_url)}"><img class="brand-logo" src="${assetBase}/brand/cap-navy.svg" alt=""><span class="brand-rule" aria-hidden="true"></span><span class="brand-names"><span class="brand-name">${escapeHtml(site.brand)}</span><span class="brand-ar">${escapeHtml(site.brand_ar)}</span></span></a><a class="brand-link" href="${escapeHtml(site.brand_url)}">${escapeHtml(site.brand_link)}</a></div></header>`;
   const footer = `<footer class="site-footer"><span class="footer-lockup"><img src="${assetBase}/brand/cap-navy.svg" alt=""><span><strong>${escapeHtml(site.brand)}</strong><br><small>${escapeHtml(site.brand_ar)}</small></span></span><span class="footer-signature">${escapeHtml(site.signature)}</span><a href="${siteUrl}/video-extras">\u0643\u0644 \u0627\u0644\u0645\u0644\u062d\u0642\u0627\u062a</a></footer>`;
   const width = kind === 'hub' ? 'wide' : 'narrow';
   return `<link rel="stylesheet" href="${assetBase}/vx.css">` +
-    `<div class="vx" ${rootAttrs}><div class="container ${width}">` +
+    `<div class="vx" ${rootAttrs}>${header}<div class="container ${width}">` +
     `${body}</div>${footer}` +
     `<script type="application/ld+json">${pageJsonLd(html)}</script></div>` +
     `<script src="${assetBase}/vx.js" defer></script>`;
