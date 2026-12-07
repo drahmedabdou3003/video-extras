@@ -1,0 +1,8 @@
+{
+  "name": "video-extras-static-site",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node src/serve.mjs"
+  }
+}

@@ -1,0 +1,5 @@
+codex-log*.txt
+codex-result*.md
+node_modules/
+.DS_Store
+Thumbs.db

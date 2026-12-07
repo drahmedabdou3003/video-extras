@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-12-07T18:41:42.956Z",
+  "count": 9,
+  "items": [
+    {
+      "slug": "pdf24-guide",
+      "url": "https://resources.ahmedabdou.net/pdf24-guide",
+      "title": "PDF24: كل اللي محتاجه للتعامل مع ملفات الـ PDF في مكان واحد",
+      "short_title": "دليل PDF24",
+      "eyebrow": "PDF24 · FREE TOOL",
+      "description": "برنامج مجاني بيحل أغلب مشاكل الباحثين مع ملفات الـ PDF: OCR، تحويل لـ Word، دمج، ضغط، استخراج صور وصفحات، ومقارنة نسختين من الرسالة.",
+      "tags": [
+        "PDF24",
+        "OCR",
+        "أدوات مجانية"
+      ],
+      "video_url": "",
+      "published_at": "2026-11-30"
+    },
+    {
+      "slug": "rank-papers-prompt",
+      "url": "https://resources.ahmedabdou.net/rank-papers-prompt",
+      "title": "رتّب أبحاثك حسب رسالتك إنت ببرومبت واحد",
+      "short_title": "برومبت ترتيب الأبحاث",
+      "eyebrow": "PROMPT · CLAUDE",
+      "description": "نزّل الأبحاث بالملخصات من Scopus أو PubMed، وخلّي Claude يرتبها حسب أولويتها لرسالتك في ملف Excel، من غير ما يحذف ولا بحث.",
+      "tags": [
+        "Claude",
+        "Scopus",
+        "برومبت"
+      ],
+      "video_url": "",
+      "published_at": "2026-11-07"
+    },
+    {
+      "slug": "scispace-agent-guide",
+      "url": "https://resources.ahmedabdou.net/scispace-agent-guide",
+      "title": "دليل استخدام SciSpace Agent للبحث في الدراسات السابقة",
+      "short_title": "دليل SciSpace",
+      "eyebrow": "PDF GUIDE · SCISPACE",
+      "description": "دليل PDF بالعربي لاستخدام SciSpace Agent، بنسختين: واحدة للكمبيوتر وواحدة مقاسها مناسب للموبايل.",
+      "tags": [
+        "SciSpace",
+        "دليل PDF",
+        "دراسات سابقة"
+      ],
+      "video_url": "",
+      "published_at": "2026-10-25"
+    },
+    {
+      "slug": "research-gap-prompts",
+      "url": "https://resources.ahmedabdou.net/research-gap-prompts",
+      "title": "من الدراسات السابقة لأفكار بحثية حقيقية: برومبتين",
+      "short_title": "برومبتات الفجوة البحثية",
+      "eyebrow": "PROMPTS · GEMINI NOTEBOOK + CLAUDE",
+      "description": "برومبت يستخرج الفجوات البحثية من دراساتك في Gemini Notebook، وبرومبت تاني يحوّلها لـ 5 أفكار بحثية وينقدها كممتحن صارم. بالعربي والإنجليزي.",
+      "tags": [
+        "NotebookLM",
+        "Claude",
+        "فجوة بحثية"
+      ],
+      "video_url": "",
+      "published_at": "2026-10-17"
+    },
+    {
+      "slug": "notebooklm-comparison-table",
+      "url": "https://resources.ahmedabdou.net/notebooklm-comparison-table",
+      "title": "برومبت جدول مقارنة الدراسات السابقة في NotebookLM",
+      "short_title": "برومبت جدول المقارنة",
+      "eyebrow": "PROMPT · NOTEBOOKLM",
+      "description": "برومبت يطلّع جدول مقارنة لكل الدراسات في مصادرك: السؤال، المنهجية، العينة، النتائج، القيود، والفجوات، مع توثيق كل معلومة بمصدرها.",
+      "tags": [
+        "NotebookLM",
+        "دراسات سابقة",
+        "برومبت"
+      ],
+      "video_url": "",
+      "published_at": "2026-10-04"
+    },
+    {
+      "slug": "5-ai-tools-for-researchers",
+      "url": "https://resources.ahmedabdou.net/5-ai-tools-for-researchers",
+      "title": "أهم 5 أدوات ذكاء اصطناعي للباحثين، وإمتى تستخدم كل واحدة",
+      "short_title": "دليل الـ 5 أدوات",
+      "eyebrow": "PDF GUIDE · AI TOOLS",
+      "description": "دليل PDF مختصر بأهم 5 أدوات AI للباحثين، ولكل أداة إمتى تستخدمها في رحلة الرسالة.",
+      "tags": [
+        "أدوات AI",
+        "دليل PDF"
+      ],
+      "video_url": "",
+      "published_at": "2026-09-29"
+    },
+    {
+      "slug": "elicit-vs-researchrabbit",
+      "url": "https://resources.ahmedabdou.net/elicit-vs-researchrabbit",
+      "title": "الفرق بين Elicit وResearchRabbit، وإمتى تستخدم كل واحدة",
+      "short_title": "Elicit أم ResearchRabbit",
+      "eyebrow": "PDF GUIDE · ELICIT × RESEARCHRABBIT",
+      "description": "صفحتين PDF بيوضحوا الفرق بين Elicit وResearchRabbit، وإمتى تختار كل أداة وأنت بتدور على الدراسات السابقة.",
+      "tags": [
+        "Elicit",
+        "ResearchRabbit",
+        "دليل PDF"
+      ],
+      "video_url": "",
+      "published_at": "2026-08-15"
+    },
+    {
+      "slug": "scholarcy-guide",
+      "url": "https://resources.ahmedabdou.net/scholarcy-guide",
+      "title": "دليل استخدام Scholarcy لتلخيص الأبحاث",
+      "short_title": "دليل Scholarcy",
+      "eyebrow": "PDF GUIDE · SCHOLARCY",
+      "description": "دليل كامل لاستخدام Scholarcy، ومعاه أسئلة تلخيص البحث والحكم عليه قبل ما تقراه. بنسخة للكمبيوتر ونسخة للموبايل.",
+      "tags": [
+        "Scholarcy",
+        "دليل PDF",
+        "تلخيص"
+      ],
+      "video_url": "",
+      "published_at": ""
+    },
+    {
+      "slug": "reference-checklist",
+      "url": "https://resources.ahmedabdou.net/reference-checklist",
+      "title": "Checklist التحقق من المراجع",
+      "short_title": "Checklist المراجع",
+      "eyebrow": "CHECKLIST · REFERENCES",
+      "description": "قائمة مراجعة PDF تمشي عليها خطوة بخطوة علشان تتأكد إن كل مرجع في رسالتك سليم قبل التسليم.",
+      "tags": [
+        "مراجع",
+        "Checklist",
+        "دليل PDF"
+      ],
+      "video_url": "",
+      "published_at": ""
+    }
+  ]
+}

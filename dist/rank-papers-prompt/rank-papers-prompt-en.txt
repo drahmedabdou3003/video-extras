@@ -1,0 +1,19 @@
+I am writing my thesis and I need your help prioritizing the papers I collected.
+
+My thesis:
+- Title: [write the title]
+- Discipline: [write your field]
+- Research question / objectives: [write them]
+- Population / sample: [write the sample]
+- Main variables: [write the variables]
+- The point I am writing now (optional): [write the point]
+
+The attached file is a database export with titles, abstracts, and DOIs.
+
+Your task:
+1. Read the abstract of every paper yourself. Do not judge relevance by keyword matching alone.
+2. Rank all papers by priority for my thesis (High / Medium / Low).
+3. For each paper give: rank, title, year, journal, DOI exactly as written in the file, priority, best chapter to use it in (Introduction / Literature Review / Methods / Discussion), and a one-line reason.
+4. Do not exclude any paper. Put less relevant papers at the end with the reason.
+5. Use only papers from the file. If a paper has no DOI in the file, write "No DOI in file". Never add a paper that is not in the file.
+6. Give me the final result as a downloadable Excel file.

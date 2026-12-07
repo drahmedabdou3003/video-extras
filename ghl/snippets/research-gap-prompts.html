@@ -1,0 +1,193 @@
+<link rel="stylesheet" href="https://drahmedabdou3003.github.io/video-extras/ghl/assets/vx.css"><div class="vx" data-vx="extra"><div class="container narrow"><nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="https://resources.ahmedabdou.net/video-extras">الرئيسية</a>
+    <span aria-hidden="true">›</span>
+    <a href="https://resources.ahmedabdou.net/video-extras">ملحقات الفيديوهات</a>
+    <span aria-hidden="true">›</span><span aria-current="page">برومبتات الفجوة البحثية</span>
+  </nav>
+    <section class="hero extra-hero">
+      <p class="eyebrow">PROMPTS · GEMINI NOTEBOOK + CLAUDE</p>
+      <h1><span class="aa-two"><span>من الدراسات السابقة لأفكار بحثية حقيقية:</span> <span class="lt">برومبتين</span></span></h1>
+      <p class="lede">برومبت يستخرج الفجوات البحثية من دراساتك في Gemini Notebook، وبرومبت تاني يحوّلها لـ 5 أفكار بحثية وينقدها كممتحن صارم. بالعربي والإنجليزي.</p>
+      <div class="tag-list"><span class="tag">NotebookLM</span><span class="tag">Claude</span><span class="tag">فجوة بحثية</span></div>
+    </section>
+    
+    <div class="article-content"><section class="content-section">
+    <div class="section-title"><span class="icon-tile"><img src="https://drahmedabdou3003.github.io/video-extras/ghl/assets/brand/list-checks.svg" alt="" loading="lazy"></span><h2>قبل ما تبدأ</h2></div><ol class="steps">
+    <li>
+      <span class="number">1</span>
+      <div>
+        <h3>اجمع دراسات حديثة</h3>
+        <p>في النقطة البحثية اللي مهتم بيها، وحمّل النص الكامل.</p>
+      </div>
+    </li>
+    <li>
+      <span class="number">2</span>
+      <div>
+        <h3>ارفعها على Gemini Notebook</h3>
+        <p>NotebookLM سابقًا، واعمل Select All للمصادر.</p>
+      </div>
+    </li>
+    <li>
+      <span class="number">3</span>
+      <div>
+        <h3>غيّر الكلام اللي بين [ ]</h3>
+        <p>بتفاصيل موضوعك قبل ما تبعت البرومبت التاني.</p>
+      </div>
+    </li></ol>
+  </section><section class="content-section prompt-box" data-prompt>
+    <div class="section-title"><span class="icon-tile"><img src="https://drahmedabdou3003.github.io/video-extras/ghl/assets/brand/pen-nib.svg" alt="" loading="lazy"></span><h2>البرومبت الأول: استخراج الفجوات البحثية</h2></div><div class="prompt-tabs" role="tablist"
+      aria-label="Prompt variants">
+    <button type="button" role="tab"
+      aria-selected="true" class="prompt-tab active"
+      data-variant="0">عربي</button><button type="button" role="tab"
+      aria-selected="false" class="prompt-tab"
+      data-variant="1">English</button>
+  </div><div class="prompt-variant" data-variant-panel="0">
+    <div class="prompt-meta">
+      <code>research-gaps-prompt-ar.txt</code>
+      <span>يُستخدم في: Gemini Notebook</span>
+    </div>
+    <pre class="prompt-preview" data-prompt-preview dir="rtl"><code>تصرّف كمحلل بحث علمي أكاديمي. اقرأ كل المصادر الموجودة في هذا الـ Notebook بعناية.
+
+استخرج من كل دراسة:
+1. القيود (Limitations) التي ذكرها الباحثون
+2. الأسئلة البحثية التي لم تتم الإجابة عنها (من قسم Future Research أو الخاتمة)
+3. النتائج التي تتعارض مع دراسات أخرى في هذا الـ Notebook
+4. الفجوات البحثية المحتملة
+
+القواعد:
+- استخدم المصادر المرفوعة فقط، ولا تضف أي معلومات من خارجها.
+- اذكر المصدر لكل نقطة.
+- إذا لم تذكر الدراسة أحد هذه البنود، اكتب &quot;غير مذكور&quot;.
+
+المخرجات:
+- جدول واحد بالأعمدة التالية: الدراسة (الباحث، السنة) | القيود | الأسئلة غير المُجاب عنها | النتائج المتعارضة | الفجوات المحتملة
+- ثم قائمة مختصرة بالفجوات التي تكررت في أكثر من دراسة.</code></pre>
+    <button class="text-button expand-prompt" type="button" aria-expanded="false">
+      اعرض البرومبت كامل
+    </button>
+    <div class="prompt-actions">
+      <button class="button copy-button" type="button" data-copy-prompt>
+        انسخ البرومبت
+      </button>
+      <a class="button button-outline" href="#" data-filename="research-gaps-prompt-ar.txt" data-download-prompt>
+        حمّل كملف .txt
+      </a>
+    </div>
+    <span class="copy-status" aria-live="polite"></span>
+  </div><div class="prompt-variant" data-variant-panel="1" hidden>
+    <div class="prompt-meta">
+      <code>research-gaps-prompt-en.txt</code>
+      <span>يُستخدم في: Gemini Notebook</span>
+    </div>
+    <pre class="prompt-preview" data-prompt-preview dir="ltr"><code>You are an academic research analyst. Read every source in this notebook carefully.
+
+For each study, extract:
+1. Limitations reported by the authors
+2. Unanswered research questions (from the Future Research or Conclusion sections)
+3. Findings that conflict with other studies in this notebook
+4. Potential research gaps
+
+Rules:
+- Use only the uploaded sources. Do not add outside information.
+- Cite the source for every point.
+- If a study does not mention something, write &quot;Not reported&quot;.
+
+Output:
+- One table with these columns: Study (author, year) | Limitations | Unanswered questions | Conflicting findings | Potential gaps
+- Then a short list of the gaps that appear in more than one study.</code></pre>
+    <button class="text-button expand-prompt" type="button" aria-expanded="false">
+      اعرض البرومبت كامل
+    </button>
+    <div class="prompt-actions">
+      <button class="button copy-button" type="button" data-copy-prompt>
+        انسخ البرومبت
+      </button>
+      <a class="button button-outline" href="#" data-filename="research-gaps-prompt-en.txt" data-download-prompt>
+        حمّل كملف .txt
+      </a>
+    </div>
+    <span class="copy-status" aria-live="polite"></span>
+  </div>
+  </section><aside class="callout ok">
+    <span class="callout-icon" aria-hidden="true">✓</span>
+    <div><h2>بعد ما الجدول يطلع</h2><ul class="plain-list"><li>دوس على أرقام المصادر واتأكد من أهم الفجوات في الـ Paper نفسه.</li></ul></div>
+  </aside><section class="content-section prompt-box" data-prompt>
+    <div class="section-title"><span class="icon-tile"><img src="https://drahmedabdou3003.github.io/video-extras/ghl/assets/brand/pen-nib.svg" alt="" loading="lazy"></span><h2>البرومبت التاني: توليد الأفكار البحثية ونقدها</h2></div><div class="prompt-tabs" role="tablist"
+      aria-label="Prompt variants">
+    <button type="button" role="tab"
+      aria-selected="true" class="prompt-tab active"
+      data-variant="0">عربي</button><button type="button" role="tab"
+      aria-selected="false" class="prompt-tab"
+      data-variant="1">English</button>
+  </div><div class="prompt-variant" data-variant-panel="0">
+    <div class="prompt-meta">
+      <code>research-ideas-prompt-ar.txt</code>
+      <span>يُستخدم في: Claude أو أي أداة AI</span>
+    </div>
+    <pre class="prompt-preview" data-prompt-preview dir="rtl"><code>تصرّف كأستاذ جامعي خبير ومشرف رسائل علمية متمرس في تخصص [تخصصك].
+
+أمامك جدول بالفجوات البحثية المستخرجة من دراسات حديثة عن [موضوعك]:
+[الصق جدول الفجوات هنا]
+
+المطلوب:
+1. اقترح أفضل 5 أفكار بحثية مبنية على هذه الفجوات فقط. يجب أن تكون كل فكرة واقعية لطالب [ماجستير / دكتوراه] لديه [الوقت، الإمكانيات، مكان التطبيق].
+2. لكل فكرة اكتب: عنوانًا مقترحًا، والسؤال البحثي (بصيغة PICO إن أمكن)، والفجوة التي تعالجها، والتصميم البحثي المقترح، والعينة المطلوبة.
+3. انقد كل فكرة كممتحن صارم: نقاط الضعف، ومخاطر التنفيذ، والجوانب الأخلاقية.
+4. رتّب الأفكار الخمس واشرح سبب الترتيب.
+
+لا تدّعِ أن أي فكرة جديدة. ولكل فكرة، اذكر ما يجب أن أتحقق منه في الدراسات السابقة قبل عرضها على المشرف.</code></pre>
+    <button class="text-button expand-prompt" type="button" aria-expanded="false">
+      اعرض البرومبت كامل
+    </button>
+    <div class="prompt-actions">
+      <button class="button copy-button" type="button" data-copy-prompt>
+        انسخ البرومبت
+      </button>
+      <a class="button button-outline" href="#" data-filename="research-ideas-prompt-ar.txt" data-download-prompt>
+        حمّل كملف .txt
+      </a>
+    </div>
+    <span class="copy-status" aria-live="polite"></span>
+  </div><div class="prompt-variant" data-variant-panel="1" hidden>
+    <div class="prompt-meta">
+      <code>research-ideas-prompt-en.txt</code>
+      <span>يُستخدم في: Claude أو أي أداة AI</span>
+    </div>
+    <pre class="prompt-preview" data-prompt-preview dir="ltr"><code>Act as a senior professor and experienced thesis supervisor in [your field].
+
+Below is a table of research gaps extracted from recent studies on [your topic]:
+[paste the gaps table here]
+
+Task:
+1. Propose the 5 best research ideas based only on these gaps. Each idea must be realistic for a [Master&#39;s / PhD] student with [time, resources, setting].
+2. For each idea, give: a proposed title, the research question (in PICO format if it fits), the gap it addresses, a suggested study design, and the sample needed.
+3. Critique each idea as a strict examiner: weaknesses, feasibility risks, and ethical issues.
+4. Rank the 5 ideas and explain why.
+
+Do not claim that any idea is new. For each idea, list what I must check in the literature before presenting it to my supervisor.</code></pre>
+    <button class="text-button expand-prompt" type="button" aria-expanded="false">
+      اعرض البرومبت كامل
+    </button>
+    <div class="prompt-actions">
+      <button class="button copy-button" type="button" data-copy-prompt>
+        انسخ البرومبت
+      </button>
+      <a class="button button-outline" href="#" data-filename="research-ideas-prompt-en.txt" data-download-prompt>
+        حمّل كملف .txt
+      </a>
+    </div>
+    <span class="copy-status" aria-live="polite"></span>
+  </div>
+  </section><aside class="callout warn">
+    <span class="callout-icon" aria-hidden="true">⚠</span>
+    <div><h2>خلي بالك</h2><ul class="plain-list"><li>الـ AI مش هيثبتلك إن الفكرة جديدة. ابحث ورا كل فكرة بنفسك وافهمها كويس جدًا قبل ما تعرضها على مشرفك.</li></ul></div>
+  </aside></div>
+    <aside class="course-cta" data-theme="ink">
+    <p class="eyebrow">THESIS WRITING WITH AI</p>
+    <h2><span class="aa-two">عايز الـ Workflow كامل؟</span></h2>
+    <p>الملحق ده جزء صغير من Workflow كامل للبحث العلمي بأدوات الـ AI: من البحث في قواعد البيانات، لترتيب الأبحاث وقرايتها، لحد كتابة الرسالة بطريقة علمية صحيحة. ومعاك 14 يوم تقدر تسترد فيهم اشتراكك كامل لو ما استفدتش.</p>
+    <a class="button" href="https://academy.ahmedabdou.net" target="_blank" rel="noopener">
+      تفاصيل كورس Thesis Writing with AI ↗
+    </a>
+  </aside></div><footer class="site-footer"><span class="footer-lockup"><img src="https://drahmedabdou3003.github.io/video-extras/ghl/assets/brand/cap-navy.svg" alt=""><span><strong>Dr Ahmed Abdou Academy</strong><br><small>أكاديمية د. أحمد عبده</small></span></span><span class="footer-signature">Dr Ahmed Abdou — Research Coach</span><a href="https://resources.ahmedabdou.net/video-extras">كل الملحقات</a></footer><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"من الدراسات السابقة لأفكار بحثية حقيقية: برومبتين","url":"https://resources.ahmedabdou.net/research-gap-prompts/","description":"برومبت يستخرج الفجوات البحثية من دراساتك في Gemini Notebook، وبرومبت تاني يحوّلها لـ 5 أفكار بحثية وينقدها كممتحن صارم. بالعربي والإنجليزي.","inLanguage":"ar","isPartOf":{"@type":"CollectionPage","name":"ملحقات الفيديوهات: البرومبتات والملفات من كل فيديو","url":"https://resources.ahmedabdou.net/video-extras/"}}</script></div><script src="https://drahmedabdou3003.github.io/video-extras/ghl/assets/vx.js" defer></script>

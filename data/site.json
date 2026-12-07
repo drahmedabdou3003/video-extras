@@ -1,0 +1,36 @@
+{
+  "lang": "ar",
+  "dir": "rtl",
+  "base_url": "https://resources.ahmedabdou.net",
+  "ghl": {
+    "site_url": "https://resources.ahmedabdou.net",
+    "asset_base": "https://drahmedabdou3003.github.io/video-extras/ghl/assets",
+    "local_asset_base": "/ghl/assets"
+  },
+  "brand": "Dr Ahmed Abdou Academy",
+  "brand_ar": "أكاديمية د. أحمد عبده",
+  "brand_link": "academy.ahmedabdou.net",
+  "brand_url": "https://academy.ahmedabdou.net",
+  "signature": "Dr Ahmed Abdou — Research Coach",
+  "audience": "لطلاب الماجستير والدكتوراه والباحثين",
+  "hub": {
+    "slug": "video-extras",
+    "eyebrow": "VIDEO EXTRAS",
+    "title": "ملحقات الفيديوهات: البرومبتات والملفات من كل فيديو",
+    "subtitle": "كل برومبت ودليل وملف ذكرناه في فيديوهات الصفحة، متجمّعين في مكان واحد وجاهزين للنسخ والتحميل.",
+    "intro_eyebrow": "FOR RESEARCHERS",
+    "intro_title": "كل اللي ظهر في الفيديو، جاهز تستخدمه",
+    "intro_body": "بدل ما توقف الفيديو وتكتب البرومبت بإيدك أو تدور على الملف، كل فيديو ليه صفحة فيها البرومبت كامل والخطوات والأدوات والملف. ولينك كل صفحة ثابت، فاللي حفظه من البوست هيفضل شغال.",
+    "faq": [
+      { "q": "إيه هي ملحقات الفيديوهات؟", "a": "صفحات مرافقة لفيديوهات صفحة Thesis Writing Course على فيسبوك. كل صفحة فيها البرومبتات والأدلة والملفات اللي اتشرحت في الفيديو، علشان تستخدمها على طول." },
+      { "q": "هل لينكات الصفحات هتتغير؟", "a": "لأ. كل ملحق ليه لينك ثابت، والصفحة دي فهرس بيجمعهم بس." },
+      { "q": "أوصل لملحق فيديو معيّن إزاي؟", "a": "اختار الفيديو من القائمة تحت، أو استخدم البحث والتاجز، أو افتح اللينك الموجود في البوست." }
+    ]
+  },
+  "course_cta": {
+    "title": "عايز الـ Workflow كامل؟",
+    "body": "الملحق ده جزء صغير من Workflow كامل للبحث العلمي بأدوات الـ AI: من البحث في قواعد البيانات، لترتيب الأبحاث وقرايتها، لحد كتابة الرسالة بطريقة علمية صحيحة. ومعاك 14 يوم تقدر تسترد فيهم اشتراكك كامل لو ما استفدتش.",
+    "label": "تفاصيل كورس Thesis Writing with AI",
+    "url": "https://academy.ahmedabdou.net"
+  }
+}

@@ -1,0 +1,12 @@
+Act as a senior professor and experienced thesis supervisor in [your field].
+
+Below is a table of research gaps extracted from recent studies on [your topic]:
+[paste the gaps table here]
+
+Task:
+1. Propose the 5 best research ideas based only on these gaps. Each idea must be realistic for a [Master's / PhD] student with [time, resources, setting].
+2. For each idea, give: a proposed title, the research question (in PICO format if it fits), the gap it addresses, a suggested study design, and the sample needed.
+3. Critique each idea as a strict examiner: weaknesses, feasibility risks, and ethical issues.
+4. Rank the 5 ideas and explain why.
+
+Do not claim that any idea is new. For each idea, list what I must check in the literature before presenting it to my supervisor.

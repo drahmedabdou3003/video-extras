@@ -1,0 +1,24 @@
+Create a comparative table for ALL studies in the provided sources.
+
+For each study, extract and compare:
+1. Research Question / Objective
+2. Study Context / Setting
+3. Population / Unit of Analysis
+4. Methodology / Research Methods
+5. Key Variables / Concepts
+6. Comparison / Reference Group, if applicable
+7. Main Outcome / Conclusion
+8. Key Quantitative / Qualitative Results
+9. Limitations / Sources of Bias
+10. Contribution / Evidence Gaps
+
+Rules:
+- Include ALL relevant studies.
+- Do not infer or fabricate missing information; use "NR" if not reported and "N/A" if not applicable.
+- Adapt the terminology to the discipline and research design.
+- Preserve important numerical results when available.
+- Cite every extracted item to its source.
+- Keep the table concise and easy to compare.
+- After the table, summarize the main similarities, differences, consistent findings, conflicting findings, limitations, and evidence gaps across the studies.
+
+Write the output in English.
