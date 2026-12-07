@@ -413,8 +413,18 @@
    color: var(--acc); }
 .vx .course-cta .aa-two .lt {
    color: var(--acc); }
-@media (max-width: 850px) { .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .site-header { padding-inline: 18px; } }
-@media (max-width: 899px) { .extra-hero { grid-template-columns: minmax(0, 1fr); gap: 24px; } .hero-video { width: min(300px, 100%); justify-self: center; } }
+@media (max-width: 850px) {
+.vx .card-grid {
+   grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.vx .site-header {
+   padding-inline: 18px; }
+}
+@media (max-width: 899px) {
+.vx .extra-hero {
+   grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.vx .hero-video {
+   width: min(300px, 100%); justify-self: center; }
+}
 @media (max-width: 560px) {
 .vx {
    font-size: 17px; }
