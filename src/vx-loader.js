@@ -38,7 +38,8 @@
   function mount(el) {
     if (el.getAttribute('data-vx-mounted')) return;
     el.setAttribute('data-vx-mounted', '1');
-    var page = el.getAttribute('data-vx-page');
+    var page = el.getAttribute('data-vx-page') ||
+      location.pathname.replace(/^/+|/+$/g, '').split('/').pop() || 'video-extras';
     fetch(base + '/pages/' + encodeURIComponent(page) + '.html?v=' + bucket)
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
       .then(function (html) {
@@ -53,7 +54,10 @@
       });
   }
 
-  function run() { document.querySelectorAll('[data-vx-page]').forEach(mount); }
+  function run() {
+    var el = document.querySelector('[data-vx-page]');
+    if (el) mount(el);
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
 })();
