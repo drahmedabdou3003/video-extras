@@ -40,8 +40,13 @@
     el.setAttribute('data-vx-mounted', '1');
     var page = el.getAttribute('data-vx-page') ||
       location.pathname.replace(/^\/+|\/+$/g, '').split('/').pop() || 'video-extras';
-    fetch(base + '/pages/' + encodeURIComponent(page) + '.html?v=' + bucket)
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    function get(name) {
+      return fetch(base + '/pages/' + encodeURIComponent(name) + '.html?v=' + bucket)
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
+    }
+    /* Unknown paths (site root, the funnel's own path, a renamed step) show the hub. */
+    get(page)
+      .catch(function () { if (page === 'video-extras') throw new Error('hub'); return get('video-extras'); })
       .then(function (html) {
         el.innerHTML = html.replace(/<script\b(?![^>]*application\/ld\+json)[^>]*>[\s\S]*?<\/script>/gi, '');
         applySeo(el);
