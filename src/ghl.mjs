@@ -189,6 +189,7 @@ async function prepareOutput() {
   const css = await readFile(path.join(root, 'src/styles.css'), 'utf8');
   await writeFile(path.join(output, 'assets/vx.css'), scopeStyles(css), 'utf8');
   await copyFile(path.join(root, 'src/vx.js'), path.join(output, 'assets/vx.js'));
+  await copyFile(path.join(root, 'src/vx-loader.js'), path.join(output, 'assets/vx-loader.js'));
   await mkdir(path.join(output, 'assets/brand'), { recursive: true });
   for (const asset of ['cap-navy.svg', 'cap-cream.svg', 'cap-champagne.svg', 'magnifying-glass.svg', 'book-open.svg', 'file-doc.svg', 'list-checks.svg', 'pen-nib.svg', 'question.svg']) {
     await copyFile(path.join(root, 'src/brand', asset), path.join(output, 'assets/brand', asset));
@@ -282,6 +283,8 @@ async function writePage(name, extra, kind) {
     snippet,
     'utf8',
   );
+  await mkdir(path.join(output, 'assets/pages'), { recursive: true });
+  await writeFile(path.join(output, 'assets/pages', `${name}.html`), snippet, 'utf8');
   return { name, snippet, row: buildSeoRow(name, extra, snippet) };
 }
 

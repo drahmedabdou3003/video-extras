@@ -1,0 +1,37 @@
+/* Loads a pre-rendered page from the asset host into a GHL page.
+   GHL Custom Code per page:
+   <div data-vx-page="SLUG"></div>
+   <script src="ASSET_BASE/vx-loader.js"></script>
+   Edits to existing pages go live with a git push; GHL is not touched. */
+(function () {
+  var script = document.currentScript;
+  var base = script ? script.src.replace(/\/[^\/]*$/, '') : '';
+  var bucket = Math.floor(Date.now() / 300000);
+
+  function loadVx() {
+    if (window.__vxInit) { window.__vxInit(); return; }
+    var js = document.createElement('script');
+    js.src = base + '/vx.js?v=' + bucket;
+    document.head.appendChild(js);
+  }
+
+  function mount(el) {
+    if (el.getAttribute('data-vx-mounted')) return;
+    el.setAttribute('data-vx-mounted', '1');
+    var page = el.getAttribute('data-vx-page');
+    fetch(base + '/pages/' + encodeURIComponent(page) + '.html?v=' + bucket)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (html) {
+        el.innerHTML = html.replace(/<script\b(?![^>]*application\/ld\+json)[^>]*>[\s\S]*?<\/script>/gi, '');
+        loadVx();
+      })
+      .catch(function () {
+        el.innerHTML = '<p style="padding:32px;text-align:center;font-family:sans-serif">' +
+          '<a href="/video-extras">كل الملحقات</a></p>';
+      });
+  }
+
+  function run() { document.querySelectorAll('[data-vx-page]').forEach(mount); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();

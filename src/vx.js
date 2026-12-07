@@ -1,10 +1,14 @@
 if (!window.__vxLoaded) {
   window.__vxLoaded = true;
-  document.addEventListener('DOMContentLoaded', initializeRoots);
+  window.__vxInit = initializeRoots;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initializeRoots);
+  else initializeRoots();
 }
 
 function initializeRoots() {
   document.querySelectorAll('.vx').forEach(root => {
+    if (root.dataset.vxReady) return;
+    root.dataset.vxReady = '1';
     if (root.dataset.vx === 'hub') setupHub(root);
     if (root.dataset.vx === 'extra') setupExtra(root);
   });
