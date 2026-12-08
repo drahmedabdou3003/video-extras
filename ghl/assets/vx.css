@@ -243,6 +243,28 @@
    color: var(--on-dark); text-decoration: none; }
 .vx .play-disc {
    display: grid; width: 72px; height: 72px; place-items: center; padding-left: 5px; border-radius: 50%; background: var(--acc); color: var(--navy); font-size: 28px; }
+.vx .video-poster.has-thumb {
+   position: relative; justify-content: center; }
+.vx .video-poster.has-thumb::after {
+   position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,35,64,0) 45%, rgba(14,35,64,.55) 100%); content: ""; }
+.vx .video-thumb {
+   position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.vx .video-poster.has-thumb .play-disc {
+   position: relative; z-index: 1; box-shadow: 0 6px 22px rgba(0,0,0,.35); transition: transform .18s ease; }
+.vx .video-poster.has-thumb .play-label {
+   position: absolute; z-index: 1; bottom: 18px; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.vx .video-poster.has-thumb:hover .play-disc, .vx .card-media:hover .play-disc {
+   transform: scale(1.08); }
+.vx .card-media {
+   position: relative; display: block; width: calc(100% + 38px); margin: -19px -19px 14px; aspect-ratio: 16 / 10; overflow: hidden; background: var(--navy2); }
+.vx .card-media img {
+   display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: transform .25s ease; }
+.vx .card-media:hover img {
+   transform: scale(1.04); }
+.vx .card-media .play-disc {
+   position: absolute; inset: 0; width: 60px; height: 60px; margin: auto; box-shadow: 0 6px 22px rgba(0,0,0,.35); font-size: 24px; transition: transform .18s ease; }
+.vx .extra-card .card-media + .type-badge {
+   margin-top: 0; }
 .vx .video-frame iframe {
    display: block; height: auto; padding: 0; }
 .vx .video-frame.is-playing iframe {

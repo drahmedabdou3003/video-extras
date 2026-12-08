@@ -23,7 +23,7 @@
    - `published_at`: تاريخ النهارده
    - `video_url`: لينك الريل من فيسبوك (`https://www.facebook.com/reel/<id>/`)
    - حط الـ PDF في `files/`، واكتب اسمه في `downloads`
-2. شغّل `node src/build.mjs` (لازم يطلع `Missing files: none`)، وبعدين `git push`.
+2. شغّل `node src/fetch-thumbs.mjs`، وده بيجيب فريم من الفيديو يظهر على الكارت وفي صفحة الملحق. وبعدين `node src/build.mjs` (لازم يطلع `Missing files: none`)، وبعدين `git push`.
 3. **في GHL** (مرة واحدة لكل ملحق جديد، دقيقتين):
    - Sites ← Funnels ← **Video Extras Library** ← **Add new step**
    - الاسم والـ Path = نفس الـ `slug` بالظبط

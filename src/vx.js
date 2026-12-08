@@ -29,7 +29,14 @@ function renderCard(item, root) {
   const type = item.type || 'tool';
   const icon = ({ prompt: 'pen-nib', guide: 'file-doc', tool: 'magnifying-glass' })[type];
   const assetBase = root.dataset.index.replace(/extras-index\.json(?:\?.*)?$/, '');
-  const video = item.video_url
+  const playTitle = escapeHtml(item.short_title || item.title);
+  const media = item.video_url && item.thumb
+    ? `<a class="card-media" href="${escapeHtml(item.video_url)}" target="_blank" rel="noopener" ` +
+      `data-video-open data-video-url="${escapeHtml(item.video_url)}" data-video-title="${playTitle}" ` +
+      `aria-label="\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: ${playTitle}">` +
+      `<img src="${escapeHtml(item.thumb)}" alt="" loading="lazy"><span class="play-disc" aria-hidden="true">\u25b6</span></a>`
+    : '';
+  const video = item.video_url && !media
     ? `<a class="button video-card-button" href="${escapeHtml(item.video_url)}" ` +
       `target="_blank" rel="noopener" data-video-open data-video-url="${escapeHtml(item.video_url)}" data-video-title="${escapeHtml(item.short_title || item.title)}">\u25b6 \u0634\u0648\u0641 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</a>`
     : '';
@@ -45,7 +52,8 @@ function renderCard(item, root) {
   const chips = escapeHtml(tags.join('|'));
   const typeLabels = { prompt: '\u0628\u0631\u0648\u0645\u0628\u062a', guide: '\u062f\u0644\u064a\u0644 PDF', tool: '\u0623\u062f\u0627\u0629' };
   return `<article class="extra-card type-${type}" data-search="${terms}" ` +
-    `data-tags="${chips}"><span class="icon-tile"><img src="${assetBase}brand/${icon}.svg" alt="" loading="lazy"></span>` +
+    `data-tags="${chips}">` +
+    (media || `<span class="icon-tile"><img src="${assetBase}brand/${icon}.svg" alt="" loading="lazy"></span>`) +
     `<span class="type-badge type-${type}">${typeLabels[type] || typeLabels.tool}</span>${video}` +
     `<p class="eyebrow">${escapeHtml(item.eyebrow)}</p>` +
     `<h3><a href="${url}">${title}</a></h3>` +

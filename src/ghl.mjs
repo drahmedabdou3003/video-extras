@@ -6,6 +6,7 @@ import {
   stat,
   writeFile,
 } from 'node:fs/promises';
+import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -194,6 +195,10 @@ async function prepareOutput() {
   for (const asset of ['cap-navy.svg', 'cap-cream.svg', 'cap-champagne.svg', 'magnifying-glass.svg', 'book-open.svg', 'file-doc.svg', 'list-checks.svg', 'pen-nib.svg', 'question.svg']) {
     await copyFile(path.join(root, 'src/brand', asset), path.join(output, 'assets/brand', asset));
   }
+  await mkdir(path.join(output, 'assets/thumbs'), { recursive: true });
+  for (const thumb of readdirSync(path.join(root, 'src/thumbs')).filter(name => name.endsWith('.jpg'))) {
+    await copyFile(path.join(root, 'src/thumbs', thumb), path.join(output, 'assets/thumbs', thumb));
+  }
 }
 
 function classifyExtra(extra) {
@@ -215,6 +220,9 @@ function buildIndex() {
       description: extra.description,
       tags: extra.tags || [],
       video_url: extra.video_url || '',
+      thumb: extra.video_url && existsSync(path.join(root, 'src/thumbs', `${extra.slug}.jpg`))
+        ? `${assetBase}/thumbs/${extra.slug}.jpg`
+        : '',
       published_at: extra.published_at || '',
       type: classifyExtra(extra),
     })),
@@ -241,7 +249,9 @@ async function copyExtraFiles(extra) {
 }
 
 function makeSnippet(name, html, kind) {
-  let body = rewriteLinks(mainContent(html)).replaceAll('/assets/brand/', `${assetBase}/brand/`);
+  let body = rewriteLinks(mainContent(html))
+    .replaceAll('/assets/brand/', `${assetBase}/brand/`)
+    .replaceAll('/assets/thumbs/', `${assetBase}/thumbs/`);
   if (kind === 'hub') {
     body = body.replace(
       '<span class="count-badge">',

@@ -6,11 +6,29 @@ import {
   stat,
   writeFile,
 } from 'node:fs/promises';
+import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
+
+/* A still frame of the extra's video, saved in src/thumbs/<slug>.jpg. */
+function thumbPath(extra) {
+  return extra.video_url && existsSync(path.join(root, 'src', 'thumbs', `${extra.slug}.jpg`))
+    ? `/assets/thumbs/${extra.slug}.jpg`
+    : '';
+}
+
+const playLabel = '\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648';
+
+function renderCardMedia(extra) {
+  const thumb = thumbPath(extra);
+  if (!thumb) return '';
+  const title = extra.short_title || extra.title;
+  return `<a class="card-media" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener" data-video-open data-video-url="${escapeHtml(extra.video_url)}" data-video-title="${escapeHtml(title)}" aria-label="${playLabel}: ${escapeHtml(title)}">` +
+    `<img src="${thumb}" alt="" loading="lazy"><span class="play-disc" aria-hidden="true">\u25b6</span></a>`;
+}
 const site = JSON.parse(await readFile(path.join(root, 'data/site.json'), 'utf8'));
 const extrasData = JSON.parse(await readFile(path.join(root, 'data/extras.json'), 'utf8'));
 const extras = extrasData
@@ -173,14 +191,15 @@ function getTagCounts() {
 function renderExtraCard(extra) {
   const searchTerms = [extra.title, extra.description, ...(extra.tags || [])];
   const type = extraType(extra);
-  const videoLink = extra.video_url
+  const media = renderCardMedia(extra);
+  const videoLink = extra.video_url && !media
     ? `<a class="button video-card-button" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener" data-video-open data-video-url="${escapeHtml(extra.video_url)}" data-video-title="${escapeHtml(extra.short_title || extra.title)}">\u25b6 \u0634\u0648\u0641 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</a>`
     : '';
 
   return `<article class="extra-card type-${type}"
       data-search="${escapeHtml(searchTerms.join(' ').toLocaleLowerCase())}"
       data-tags="${escapeHtml((extra.tags || []).join('|'))}">
-    ${renderIcon(typeIcon(type))}
+    ${media || renderIcon(typeIcon(type))}
     ${renderTypeBadge(type)}
     ${videoLink}
     <p class="eyebrow">${escapeHtml(extra.eyebrow)}</p>
@@ -475,7 +494,9 @@ function createExtraJsonLd(extra) {
     uploadDate: extra.published_at,
     embedUrl: facebookEmbedUrl(extra.video_url),
     contentUrl: extra.video_url,
-    thumbnailUrl: `${site.ghl?.asset_base || site.base_url}/brand/cap-navy.svg`,
+    thumbnailUrl: thumbPath(extra)
+      ? `${site.ghl?.asset_base || site.base_url}/thumbs/${extra.slug}.jpg`
+      : `${site.ghl?.asset_base || site.base_url}/brand/cap-navy.svg`,
   };
   return data;
 }
@@ -487,9 +508,10 @@ function facebookEmbedUrl(url) {
 function renderVideoPoster(extra, className = '') {
   if (!extra.video_url) return '';
   const title = extra.short_title || extra.title;
+  const thumb = thumbPath(extra);
   return `<div class="video-frame ${className}" data-video-frame>
-    <a class="video-poster" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener" data-video-play data-video-url="${escapeHtml(extra.video_url)}" data-video-title="${escapeHtml(title)}" aria-label="\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: ${escapeHtml(title)}">
-      <span class="play-disc" aria-hidden="true">\u25b6</span><span>\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</span>
+    <a class="video-poster${thumb ? ' has-thumb' : ''}" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener" data-video-play data-video-url="${escapeHtml(extra.video_url)}" data-video-title="${escapeHtml(title)}" aria-label="\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648: ${escapeHtml(title)}">
+      ${thumb ? `<img class="video-thumb" src="${thumb}" alt="" loading="lazy">` : ''}<span class="play-disc" aria-hidden="true">\u25b6</span><span class="play-label">\u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</span>
     </a>
     <a class="video-external" href="${escapeHtml(extra.video_url)}" target="_blank" rel="noopener">\u0634\u0648\u0641 \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0639\u0644\u0649 \u0641\u064a\u0633\u0628\u0648\u0643 \u2197</a>
   </div>`;
@@ -601,6 +623,10 @@ async function build() {
   await copyFile(path.join(root, 'src', 'app.js'), path.join(out, 'assets', 'app.js'));
   for (const asset of ['cap-navy.svg', 'cap-cream.svg', 'cap-champagne.svg', 'magnifying-glass.svg', 'book-open.svg', 'file-doc.svg', 'list-checks.svg', 'pen-nib.svg', 'question.svg']) {
     await copyFile(path.join(root, 'src', 'brand', asset), path.join(out, 'assets', 'brand', asset));
+  }
+  await mkdir(path.join(out, 'assets', 'thumbs'), { recursive: true });
+  for (const thumb of readdirSync(path.join(root, 'src', 'thumbs')).filter(name => name.endsWith('.jpg'))) {
+    await copyFile(path.join(root, 'src', 'thumbs', thumb), path.join(out, 'assets', 'thumbs', thumb));
   }
 
   const hubPage = renderHubPage();

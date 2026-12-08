@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:28:27.031Z",
+  "generated_at": "2026-12-08T00:39:55.697Z",
   "count": 8,
   "items": [
     {
@@ -15,6 +15,7 @@
         "تلخيص"
       ],
       "video_url": "https://www.facebook.com/reel/1847865323206915/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/scholarcy-guide.jpg",
       "published_at": "2026-11-21",
       "type": "guide"
     },
@@ -31,6 +32,7 @@
         "برومبت"
       ],
       "video_url": "https://www.facebook.com/reel/2072294943486152/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/rank-papers-prompt.jpg",
       "published_at": "2026-11-07",
       "type": "prompt"
     },
@@ -47,6 +49,7 @@
         "دراسات سابقة"
       ],
       "video_url": "https://www.facebook.com/reel/1343545544389820/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/scispace-agent-guide.jpg",
       "published_at": "2026-10-24",
       "type": "guide"
     },
@@ -63,6 +66,7 @@
         "فجوة بحثية"
       ],
       "video_url": "https://www.facebook.com/reel/1105890905491874/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/research-gap-prompts.jpg",
       "published_at": "2026-10-17",
       "type": "prompt"
     },
@@ -79,6 +83,7 @@
         "دليل PDF"
       ],
       "video_url": "",
+      "thumb": "",
       "published_at": "2026-10-09",
       "type": "guide"
     },
@@ -95,6 +100,7 @@
         "برومبت"
       ],
       "video_url": "https://www.facebook.com/reel/1413795960277220/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/notebooklm-comparison-table.jpg",
       "published_at": "2026-10-03",
       "type": "prompt"
     },
@@ -110,6 +116,7 @@
         "دليل PDF"
       ],
       "video_url": "https://www.facebook.com/reel/2422989944775462/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/5-ai-tools-for-researchers.jpg",
       "published_at": "2026-09-30",
       "type": "guide"
     },
@@ -126,6 +133,7 @@
         "دليل PDF"
       ],
       "video_url": "https://www.facebook.com/reel/1076956924894408/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/elicit-vs-researchrabbit.jpg",
       "published_at": "2026-09-30",
       "type": "guide"
     }
