@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T00:21:32.032Z",
-  "count": 7,
+  "generated_at": "2026-12-08T00:28:27.031Z",
+  "count": 8,
   "items": [
     {
       "slug": "scholarcy-guide",
@@ -65,6 +65,22 @@
       "video_url": "https://www.facebook.com/reel/1105890905491874/",
       "published_at": "2026-10-17",
       "type": "prompt"
+    },
+    {
+      "slug": "reference-checklist",
+      "url": "https://resources.ahmedabdou.net/reference-checklist",
+      "title": "Checklist التحقق من المراجع",
+      "short_title": "Checklist المراجع",
+      "eyebrow": "CHECKLIST · REFERENCES",
+      "description": "قائمة مراجعة PDF تمشي عليها خطوة بخطوة علشان تتأكد إن كل مرجع في رسالتك سليم قبل التسليم.",
+      "tags": [
+        "مراجع",
+        "Checklist",
+        "دليل PDF"
+      ],
+      "video_url": "",
+      "published_at": "2026-10-09",
+      "type": "guide"
     },
     {
       "slug": "notebooklm-comparison-table",

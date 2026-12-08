@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/styles.css">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"ملحقات الفيديوهات: البرومبتات والملفات من كل فيديو","url":"https://resources.ahmedabdou.net/video-extras/","inLanguage":"ar","description":"كل برومبت ودليل وملف ذكرناه في فيديوهات الصفحة، متجمّعين في مكان واحد وجاهزين للنسخ والتحميل.","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"دليل استخدام Scholarcy لتلخيص الأبحاث","url":"https://resources.ahmedabdou.net/scholarcy-guide/"},{"@type":"ListItem","position":2,"name":"رتّب أبحاثك حسب رسالتك إنت ببرومبت واحد","url":"https://resources.ahmedabdou.net/rank-papers-prompt/"},{"@type":"ListItem","position":3,"name":"دليل استخدام SciSpace Agent للبحث في الدراسات السابقة","url":"https://resources.ahmedabdou.net/scispace-agent-guide/"},{"@type":"ListItem","position":4,"name":"من الدراسات السابقة لأفكار بحثية حقيقية: برومبتين","url":"https://resources.ahmedabdou.net/research-gap-prompts/"},{"@type":"ListItem","position":5,"name":"برومبت جدول مقارنة الدراسات السابقة في NotebookLM","url":"https://resources.ahmedabdou.net/notebooklm-comparison-table/"},{"@type":"ListItem","position":6,"name":"أهم 5 أدوات ذكاء اصطناعي للباحثين، وإمتى تستخدم كل واحدة","url":"https://resources.ahmedabdou.net/5-ai-tools-for-researchers/"},{"@type":"ListItem","position":7,"name":"الفرق بين Elicit وResearchRabbit، وإمتى تستخدم كل واحدة","url":"https://resources.ahmedabdou.net/elicit-vs-researchrabbit/"}]}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"ملحقات الفيديوهات: البرومبتات والملفات من كل فيديو","url":"https://resources.ahmedabdou.net/video-extras/","inLanguage":"ar","description":"كل برومبت ودليل وملف ذكرناه في فيديوهات الصفحة، متجمّعين في مكان واحد وجاهزين للنسخ والتحميل.","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"دليل استخدام Scholarcy لتلخيص الأبحاث","url":"https://resources.ahmedabdou.net/scholarcy-guide/"},{"@type":"ListItem","position":2,"name":"رتّب أبحاثك حسب رسالتك إنت ببرومبت واحد","url":"https://resources.ahmedabdou.net/rank-papers-prompt/"},{"@type":"ListItem","position":3,"name":"دليل استخدام SciSpace Agent للبحث في الدراسات السابقة","url":"https://resources.ahmedabdou.net/scispace-agent-guide/"},{"@type":"ListItem","position":4,"name":"من الدراسات السابقة لأفكار بحثية حقيقية: برومبتين","url":"https://resources.ahmedabdou.net/research-gap-prompts/"},{"@type":"ListItem","position":5,"name":"Checklist التحقق من المراجع","url":"https://resources.ahmedabdou.net/reference-checklist/"},{"@type":"ListItem","position":6,"name":"برومبت جدول مقارنة الدراسات السابقة في NotebookLM","url":"https://resources.ahmedabdou.net/notebooklm-comparison-table/"},{"@type":"ListItem","position":7,"name":"أهم 5 أدوات ذكاء اصطناعي للباحثين، وإمتى تستخدم كل واحدة","url":"https://resources.ahmedabdou.net/5-ai-tools-for-researchers/"},{"@type":"ListItem","position":8,"name":"الفرق بين Elicit وResearchRabbit، وإمتى تستخدم كل واحدة","url":"https://resources.ahmedabdou.net/elicit-vs-researchrabbit/"}]}}</script>
     <script src="/assets/app.js" defer></script>
   </head>
   <body>
@@ -48,7 +48,7 @@
           <p class="eyebrow">ALL EXTRAS</p>
           <h2 id="extras-heading">اختار الفيديو</h2>
         </div>
-        <span class="count-badge">7 ملحق</span>
+        <span class="count-badge">8 ملحق</span>
       </div>
       <div class="filters">
         <label class="search-label" for="extra-search">
@@ -83,6 +83,10 @@
       دراسات سابقة
     </button>
     <button class="tag-chip"
+        type="button" data-filter-tag="Checklist">
+      Checklist
+    </button>
+    <button class="tag-chip"
         type="button" data-filter-tag="Elicit">
       Elicit
     </button>
@@ -90,11 +94,11 @@
         type="button" data-filter-tag="ResearchRabbit">
       ResearchRabbit
     </button>
-    <button class="tag-chip"
-        type="button" data-filter-tag="Scholarcy">
+    
+    <button class="tag-chip extra-tag-chip"
+        type="button" data-filter-tag="Scholarcy" hidden>
       Scholarcy
     </button>
-    
     <button class="tag-chip extra-tag-chip"
         type="button" data-filter-tag="SciSpace" hidden>
       SciSpace
@@ -114,6 +118,10 @@
     <button class="tag-chip extra-tag-chip"
         type="button" data-filter-tag="فجوة بحثية" hidden>
       فجوة بحثية
+    </button>
+    <button class="tag-chip extra-tag-chip"
+        type="button" data-filter-tag="مراجع" hidden>
+      مراجع
     </button>
     <button class="tag-chip more-tags" type="button"
       data-more-tags aria-expanded="false">المزيد</button>
@@ -172,6 +180,20 @@
     <p class="card-description">برومبت يستخرج الفجوات البحثية من دراساتك في Gemini Notebook، وبرومبت تاني يحوّلها لـ 5 أفكار بحثية وينقدها كممتحن صارم. بالعربي والإنجليزي.</p>
     <div class="tag-list"><span class="tag">NotebookLM</span><span class="tag">Claude</span><span class="tag">فجوة بحثية</span></div>
     <a class="button" href="/research-gap-prompts/">
+      افتح الملحق
+      <span aria-hidden="true">←</span>
+    </a>
+  </article><article class="extra-card type-guide"
+      data-search="checklist التحقق من المراجع قائمة مراجعة pdf تمشي عليها خطوة بخطوة علشان تتأكد إن كل مرجع في رسالتك سليم قبل التسليم. مراجع checklist دليل pdf"
+      data-tags="مراجع|Checklist|دليل PDF">
+    <span class="icon-tile"><img src="/assets/brand/file-doc.svg" alt="" loading="lazy"></span>
+    <span class="type-badge type-guide">دليل PDF</span>
+    
+    <p class="eyebrow">CHECKLIST · REFERENCES</p>
+    <h3><a href="/reference-checklist/">Checklist التحقق من المراجع</a></h3>
+    <p class="card-description">قائمة مراجعة PDF تمشي عليها خطوة بخطوة علشان تتأكد إن كل مرجع في رسالتك سليم قبل التسليم.</p>
+    <div class="tag-list"><span class="tag">مراجع</span><span class="tag">Checklist</span><span class="tag">دليل PDF</span></div>
+    <a class="button" href="/reference-checklist/">
       افتح الملحق
       <span aria-hidden="true">←</span>
     </a>

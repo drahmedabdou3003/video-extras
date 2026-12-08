@@ -433,7 +433,7 @@
     "requested_file": [
       "check_list_ref"
     ],
-    "status": "draft",
+    "status": "published",
     "published_at": "2026-10-09",
     "eyebrow": "CHECKLIST · REFERENCES",
     "title": "Checklist التحقق من المراجع",
@@ -444,7 +444,7 @@
       "Checklist",
       "دليل PDF"
     ],
-    "video_url": "https://www.facebook.com/reel/1436108775293328/",
+    "video_url": "",
     "blocks": [
       {
         "type": "downloads",
