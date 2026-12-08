@@ -1,7 +1,41 @@
 {
-  "generated_at": "2026-12-08T00:39:55.697Z",
-  "count": 8,
+  "generated_at": "2026-12-08T02:26:25.165Z",
+  "count": 15,
   "items": [
+    {
+      "slug": "zotero-references",
+      "url": "https://resources.ahmedabdou.net/zotero-references",
+      "title": "Zotero: اكتب ونسّق كل مراجع الرسالة في ثانية",
+      "short_title": "المراجع بـ Zotero",
+      "eyebrow": "FREE TOOL · ZOTERO",
+      "description": "برنامج مجاني وبيدعم العربي، بيحفظ المراجع من المتصفح ويكتبها وينسقها في Word بأي Style. ده رابط البرنامج والإضافة والخطوات.",
+      "tags": [
+        "Zotero",
+        "المراجع",
+        "أداة مجانية"
+      ],
+      "video_url": "https://www.facebook.com/reel/1170281315385484/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/zotero-references.jpg",
+      "published_at": "2026-12-02",
+      "type": "tool"
+    },
+    {
+      "slug": "filee-pdf-to-word",
+      "url": "https://resources.ahmedabdou.net/filee-pdf-to-word",
+      "title": "Filee: حوّل أي ملف من PDF لـ Word مجانًا من غير ما ترفعه على أي موقع",
+      "short_title": "تحويل الملفات بـ Filee",
+      "eyebrow": "FREE TOOL · FILEE",
+      "description": "برنامج مجاني بيحوّل الملفات على جهازك، من غير ما ترفع رسالتك أو أبحاثك على أي موقع. ده رابط التحميل وخطوات التشغيل.",
+      "tags": [
+        "Filee",
+        "PDF to Word",
+        "أداة مجانية"
+      ],
+      "video_url": "https://www.facebook.com/reel/1125125007010909/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/filee-pdf-to-word.jpg",
+      "published_at": "2026-11-28",
+      "type": "tool"
+    },
     {
       "slug": "scholarcy-guide",
       "url": "https://resources.ahmedabdou.net/scholarcy-guide",
@@ -37,6 +71,40 @@
       "type": "prompt"
     },
     {
+      "slug": "explainpaper",
+      "url": "https://resources.ahmedabdou.net/explainpaper",
+      "title": "Explainpaper: افهم أي فقرة صعبة في البحث وإنت بتقراه",
+      "short_title": "أداة Explainpaper",
+      "eyebrow": "FREE TOOL · EXPLAINPAPER",
+      "description": "ارفع البحث، ظلّل أي فقرة صعبة، والأداة تشرحهالك. ومعاها 3 أسئلة تسألها بعد ما تظلّل الفقرة علشان تفهمها صح.",
+      "tags": [
+        "Explainpaper",
+        "قراءة الأبحاث",
+        "أداة مجانية"
+      ],
+      "video_url": "https://www.facebook.com/reel/3002081280126884/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/explainpaper.jpg",
+      "published_at": "2026-10-31",
+      "type": "prompt"
+    },
+    {
+      "slug": "scimago-journal-rank",
+      "url": "https://resources.ahmedabdou.net/scimago-journal-rank",
+      "title": "SCImago: اعرف ترتيب أي مجلة في تخصصها (Q1 لحد Q4)",
+      "short_title": "ترتيب المجلات SCImago",
+      "eyebrow": "FREE TOOL · SCIMAGO",
+      "description": "أداة مجانية مبنية على بيانات Scopus، بتديك مؤشر SJR وترتيب المجلة في كل تخصص، قبل ما تقرر تنشر فيها.",
+      "tags": [
+        "SCImago",
+        "Impact Factor",
+        "النشر العلمي"
+      ],
+      "video_url": "https://www.facebook.com/reel/1168596465825514/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/scimago-journal-rank.jpg",
+      "published_at": "2026-10-26",
+      "type": "tool"
+    },
+    {
       "slug": "scispace-agent-guide",
       "url": "https://resources.ahmedabdou.net/scispace-agent-guide",
       "title": "دليل استخدام SciSpace Agent للبحث في الدراسات السابقة",
@@ -52,6 +120,40 @@
       "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/scispace-agent-guide.jpg",
       "published_at": "2026-10-24",
       "type": "guide"
+    },
+    {
+      "slug": "chrome-extensions-for-researchers",
+      "url": "https://resources.ahmedabdou.net/chrome-extensions-for-researchers",
+      "title": "5 إضافات لازم تكون على المتصفح لو بتكتب رسالة ماجستير أو دكتوراه",
+      "short_title": "5 إضافات للمتصفح",
+      "eyebrow": "BROWSER EXTENSIONS",
+      "description": "الروابط الرسمية لأهم 5 إضافات للباحثين: Google Scholar Button وUnpaywall وScite وScribbr Citation Generator وGrammarly.",
+      "tags": [
+        "إضافات Chrome",
+        "أدوات مجانية",
+        "باحثين"
+      ],
+      "video_url": "",
+      "thumb": "",
+      "published_at": "2026-10-21",
+      "type": "tool"
+    },
+    {
+      "slug": "scite-extension",
+      "url": "https://resources.ahmedabdou.net/scite-extension",
+      "title": "إضافة Scite: اعرف مين أيّد البحث ومين عارضه",
+      "short_title": "إضافة Scite",
+      "eyebrow": "BROWSER EXTENSION · SCITE",
+      "description": "إضافة مجانية للمتصفح بتوريك جنب أي بحث عدد الأبحاث اللي أيّدته، واللي عارضته، واللي ذكرته بس.",
+      "tags": [
+        "Scite",
+        "إضافة متصفح",
+        "Citations"
+      ],
+      "video_url": "https://www.facebook.com/reel/1984530652731415/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/scite-extension.jpg",
+      "published_at": "2026-10-20",
+      "type": "tool"
     },
     {
       "slug": "research-gap-prompts",
@@ -136,6 +238,23 @@
       "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/elicit-vs-researchrabbit.jpg",
       "published_at": "2026-09-30",
       "type": "guide"
+    },
+    {
+      "slug": "consensus-search",
+      "url": "https://resources.ahmedabdou.net/consensus-search",
+      "title": "Consensus: مصادر وأبحاث علمية موثوقة لموضوع بحثك",
+      "short_title": "أداة Consensus",
+      "eyebrow": "FREE TOOL · CONSENSUS",
+      "description": "بدل ما تدور على Google وتلاقي مقالات مش علمية، Consensus بتجاوبك من أبحاث منشورة فعلًا، وكل إجابة معاها الأبحاث اللي جت منها.",
+      "tags": [
+        "Consensus",
+        "أداة مجانية",
+        "بحث عن مصادر"
+      ],
+      "video_url": "https://www.facebook.com/reel/1391207353113680/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/consensus-search.jpg",
+      "published_at": "2026-09-30",
+      "type": "tool"
     }
   ]
 }

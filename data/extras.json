@@ -516,5 +516,388 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "consensus-search",
+    "requested_file": [
+      "papers"
+    ],
+    "status": "published",
+    "published_at": "2026-09-30",
+    "eyebrow": "FREE TOOL · CONSENSUS",
+    "title": "Consensus: مصادر وأبحاث علمية موثوقة لموضوع بحثك",
+    "short_title": "أداة Consensus",
+    "description": "بدل ما تدور على Google وتلاقي مقالات مش علمية، Consensus بتجاوبك من أبحاث منشورة فعلًا، وكل إجابة معاها الأبحاث اللي جت منها.",
+    "tags": [
+      "Consensus",
+      "أداة مجانية",
+      "بحث عن مصادر"
+    ],
+    "video_url": "https://www.facebook.com/reel/1391207353113680/",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "الأداة",
+        "items": [
+          {
+            "name": "Consensus",
+            "note": "اكتب سؤالك البحثي، وهتطلعلك إجابة مبنية على أبحاث منشورة ومعاها روابط الأبحاث.",
+            "url": "https://consensus.app/"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "title": "تستخدمها إزاي",
+        "items": [
+          {
+            "title": "افتح الموقع واعمل حساب مجاني"
+          },
+          {
+            "title": "اكتب سؤالك البحثي بالإنجليزي، كسؤال مش كلمة واحدة"
+          },
+          {
+            "title": "افتح الأبحاث اللي ظهرت تحت الإجابة، واقرا الـ Abstract بنفسك"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "قبل ما تستشهد بأي بحث",
+        "items": [
+          "الإجابة ملخص من الـ AI، مش بديل إنك تفتح البحث نفسه وتتأكد من الكلام."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "scite-extension",
+    "requested_file": [
+      "cite"
+    ],
+    "status": "published",
+    "published_at": "2026-10-20",
+    "eyebrow": "BROWSER EXTENSION · SCITE",
+    "title": "إضافة Scite: اعرف مين أيّد البحث ومين عارضه",
+    "short_title": "إضافة Scite",
+    "description": "إضافة مجانية للمتصفح بتوريك جنب أي بحث عدد الأبحاث اللي أيّدته، واللي عارضته، واللي ذكرته بس.",
+    "tags": [
+      "Scite",
+      "إضافة متصفح",
+      "Citations"
+    ],
+    "video_url": "https://www.facebook.com/reel/1984530652731415/",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "حمّل الإضافة",
+        "items": [
+          {
+            "name": "Scite Browser Extension",
+            "note": "متاحة لـ Chrome وغيره من المتصفحات.",
+            "url": "https://scite.ai/extension-install"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "title": "تستخدمها إزاي",
+        "items": [
+          {
+            "title": "ركّبها على المتصفح"
+          },
+          {
+            "title": "افتح أي Paper على Google Scholar أو PubMed أو موقع المجلة"
+          },
+          {
+            "title": "هتلاقي جنبه عدد الأبحاث اللي أيّدته، واللي عارضته، واللي ذكرته بس"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "chrome-extensions-for-researchers",
+    "requested_file": [
+      "plugin"
+    ],
+    "status": "published",
+    "published_at": "2026-10-21",
+    "eyebrow": "BROWSER EXTENSIONS",
+    "title": "5 إضافات لازم تكون على المتصفح لو بتكتب رسالة ماجستير أو دكتوراه",
+    "short_title": "5 إضافات للمتصفح",
+    "description": "الروابط الرسمية لأهم 5 إضافات للباحثين: Google Scholar Button وUnpaywall وScite وScribbr Citation Generator وGrammarly.",
+    "tags": [
+      "إضافات Chrome",
+      "أدوات مجانية",
+      "باحثين"
+    ],
+    "video_url": "",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "الروابط الرسمية",
+        "items": [
+          {
+            "name": "Google Scholar Button",
+            "note": "ابحث في Google Scholar من أي صفحة، وهات الـ PDF والـ Citation بسرعة.",
+            "url": "https://chromewebstore.google.com/detail/ldipcbpaocekfooobnbcddclnhejkcpn"
+          },
+          {
+            "name": "Unpaywall",
+            "note": "بيدورلك على نسخة مجانية وقانونية من البحث.",
+            "url": "https://chromewebstore.google.com/detail/iplffkdpngmdjhlpjmppncnlhomiipha"
+          },
+          {
+            "name": "Scite",
+            "note": "بيوريك مين أيّد البحث ومين عارضه.",
+            "url": "https://scite.ai/extension-install"
+          },
+          {
+            "name": "Scribbr Citation Generator",
+            "note": "بيعملك Citation لأي صفحة أو بحث.",
+            "url": "https://chromewebstore.google.com/detail/epbobagokhieoonfplomdklollconnkl"
+          },
+          {
+            "name": "Grammarly",
+            "note": "بيراجعلك اللغة الإنجليزية وإنت بتكتب.",
+            "url": "https://www.grammarly.com/browser/chrome"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "ok",
+        "title": "بتستخدم متصفح تاني؟",
+        "items": [
+          "الروابط دي لـ Chrome وEdge. لو بتستخدم Firefox أو Safari، دوّر على اسم الإضافة في متجر المتصفح بتاعك."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "scimago-journal-rank",
+    "requested_file": [
+      "impact"
+    ],
+    "status": "published",
+    "published_at": "2026-10-26",
+    "eyebrow": "FREE TOOL · SCIMAGO",
+    "title": "SCImago: اعرف ترتيب أي مجلة في تخصصها (Q1 لحد Q4)",
+    "short_title": "ترتيب المجلات SCImago",
+    "description": "أداة مجانية مبنية على بيانات Scopus، بتديك مؤشر SJR وترتيب المجلة في كل تخصص، قبل ما تقرر تنشر فيها.",
+    "tags": [
+      "SCImago",
+      "Impact Factor",
+      "النشر العلمي"
+    ],
+    "video_url": "https://www.facebook.com/reel/1168596465825514/",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "الأداة",
+        "items": [
+          {
+            "name": "SCImago Journal & Country Rank",
+            "note": "مجانية ومن غير حساب.",
+            "url": "https://www.scimagojr.com/"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "معلومة مهمة قبل ما تستخدمها",
+        "items": [
+          "الـ Impact Factor الرسمي بيطلع من شركة Clarivate، وغالبًا محتاج اشتراك (ساعات بيبقى متاح من خلال الجامعة).",
+          "أما SCImago فهو مجاني، ومبني على بيانات Scopus، وبيديك مؤشر شبهه اسمه SJR، وكمان ترتيب المجلة في تخصصها (Q1 لحد Q4)."
+        ]
+      },
+      {
+        "type": "steps",
+        "title": "تستخدمها إزاي",
+        "items": [
+          {
+            "title": "اكتب اسم المجلة أو الـ ISSN بتاعها في خانة البحث"
+          },
+          {
+            "title": "افتح صفحة المجلة، هتلاقي الـ SJR والترتيب (Q1/Q2/Q3/Q4) في كل تخصص"
+          },
+          {
+            "title": "لو المجلة مش ظاهرة خالص، يبقى غالبًا مش متفهرسة في Scopus، أو لسه متضافتش"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "ok",
+        "title": "خلي بالك",
+        "items": [
+          "ممكن نفس المجلة تبقى Q1 هنا وQ2 في تصنيف Clarivate."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "explainpaper",
+    "requested_file": [
+      "explain"
+    ],
+    "status": "published",
+    "published_at": "2026-10-31",
+    "eyebrow": "FREE TOOL · EXPLAINPAPER",
+    "title": "Explainpaper: افهم أي فقرة صعبة في البحث وإنت بتقراه",
+    "short_title": "أداة Explainpaper",
+    "description": "ارفع البحث، ظلّل أي فقرة صعبة، والأداة تشرحهالك. ومعاها 3 أسئلة تسألها بعد ما تظلّل الفقرة علشان تفهمها صح.",
+    "tags": [
+      "Explainpaper",
+      "قراءة الأبحاث",
+      "أداة مجانية"
+    ],
+    "video_url": "https://www.facebook.com/reel/3002081280126884/",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "الأداة",
+        "items": [
+          {
+            "name": "Explainpaper",
+            "note": "ارفع الـ PDF، وظلّل الجملة أو الفقرة اللي مش فاهمها.",
+            "url": "https://www.explainpaper.com"
+          }
+        ]
+      },
+      {
+        "type": "prompt",
+        "title": "3 أسئلة تسألها بعد ما تظلّل أي فقرة صعبة",
+        "tool": "Explainpaper",
+        "variants": [
+          {
+            "label": "عربي",
+            "filename": "explainpaper-questions.txt",
+            "text": "1. اشرحلي الجملة دي بكلام بسيط، وإيه معنى كل مصطلح فيها في سياق البحث ده؟\n2. الجملة دي علاقتها إيه بالسؤال البحثي أو النتيجة الأساسية للبحث؟\n3. اديني مثال عملي يوضحها من مجال [تخصصك]."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "filee-pdf-to-word",
+    "requested_file": [
+      "filee"
+    ],
+    "status": "published",
+    "published_at": "2026-11-28",
+    "eyebrow": "FREE TOOL · FILEE",
+    "title": "Filee: حوّل أي ملف من PDF لـ Word مجانًا من غير ما ترفعه على أي موقع",
+    "short_title": "تحويل الملفات بـ Filee",
+    "description": "برنامج مجاني بيحوّل الملفات على جهازك، من غير ما ترفع رسالتك أو أبحاثك على أي موقع. ده رابط التحميل وخطوات التشغيل.",
+    "tags": [
+      "Filee",
+      "PDF to Word",
+      "أداة مجانية"
+    ],
+    "video_url": "https://www.facebook.com/reel/1125125007010909/",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "رابط التحميل",
+        "items": [
+          {
+            "name": "Filee",
+            "note": "نزّل البرنامج من الموقع الرسمي.",
+            "url": "https://filee.sh/"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "title": "الخطوات باختصار",
+        "items": [
+          {
+            "title": "حمّل البرنامج وثبّته"
+          },
+          {
+            "title": "من Engines اضغط Install على أول 4 اختيارات"
+          },
+          {
+            "title": "من Shortcuts خلّي الاختصار Modifier + press and hold وزرار الماوس الأوسط"
+          },
+          {
+            "title": "اقفل البرنامج واختار Keep in tray"
+          },
+          {
+            "title": "على أي ملف: دوس Ctrl وفضّل دايس على زرار الماوس، واختار الصيغة"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "خد بالك",
+        "items": [
+          "الـ PDF المصوّر محتاج OCR الأول.",
+          "العربي في التحويل لـ Word بيبوظ ساعات، فراجع الملف بعد التحويل."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "zotero-references",
+    "requested_file": [
+      "references"
+    ],
+    "status": "published",
+    "published_at": "2026-12-02",
+    "eyebrow": "FREE TOOL · ZOTERO",
+    "title": "Zotero: اكتب ونسّق كل مراجع الرسالة في ثانية",
+    "short_title": "المراجع بـ Zotero",
+    "description": "برنامج مجاني وبيدعم العربي، بيحفظ المراجع من المتصفح ويكتبها وينسقها في Word بأي Style. ده رابط البرنامج والإضافة والخطوات.",
+    "tags": [
+      "Zotero",
+      "المراجع",
+      "أداة مجانية"
+    ],
+    "video_url": "https://www.facebook.com/reel/1170281315385484/",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "تحميل البرنامج + إضافة Chrome",
+        "items": [
+          {
+            "name": "Zotero + Zotero Connector",
+            "note": "الاتنين من نفس الصفحة.",
+            "url": "https://www.zotero.org/download/"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "title": "الخطوات باختصار",
+        "items": [
+          {
+            "title": "نزّل Zotero وسطّبه، وبعدها سطّب Zotero Connector على Chrome"
+          },
+          {
+            "title": "افتح أي بحث ودوس على أيقونة الإضافة فوق، فيتحفظ المرجع في مكتبتك"
+          },
+          {
+            "title": "في Word هتلاقي تبويب Zotero: دوس Add/Edit Citation واختار الـ Style مرة واحدة"
+          },
+          {
+            "title": "وفي آخر صفحة دوس Add/Edit Bibliography، فتنزل قائمة المراجع كلها متنسقة"
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "ok",
+        "title": "تبويب Zotero مش ظاهر في Word؟",
+        "items": [
+          "اقفل Word بعد تسطيب البرنامج، وافتحه تاني."
+        ]
+      }
+    ]
   }
 ]
