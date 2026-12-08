@@ -40,6 +40,9 @@
     el.setAttribute('data-vx-mounted', '1');
     var page = el.getAttribute('data-vx-page') ||
       location.pathname.replace(/^\/+|\/+$/g, '').split('/').pop() || 'video-extras';
+    /* Old links from earlier posts. */
+    var aliases = { '5-ai-tools-page': '5-ai-tools-for-researchers' };
+    page = aliases[page] || page;
     function get(name) {
       return fetch(base + '/pages/' + encodeURIComponent(name) + '.html?v=' + bucket)
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
