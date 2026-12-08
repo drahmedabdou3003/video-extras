@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:26:25.165Z",
+  "generated_at": "2026-12-08T02:28:15.058Z",
   "count": 15,
   "items": [
     {
@@ -240,8 +240,8 @@
       "type": "guide"
     },
     {
-      "slug": "consensus-search",
-      "url": "https://resources.ahmedabdou.net/consensus-search",
+      "slug": "consensus-papers",
+      "url": "https://resources.ahmedabdou.net/consensus-papers",
       "title": "Consensus: مصادر وأبحاث علمية موثوقة لموضوع بحثك",
       "short_title": "أداة Consensus",
       "eyebrow": "FREE TOOL · CONSENSUS",
@@ -252,7 +252,7 @@
         "بحث عن مصادر"
       ],
       "video_url": "https://www.facebook.com/reel/1391207353113680/",
-      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/consensus-search.jpg",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/consensus-papers.jpg",
       "published_at": "2026-09-30",
       "type": "tool"
     }
