@@ -1,0 +1,14 @@
+Use ONLY the uploaded sources. The source titled "My Results" contains the findings of my thesis; all other sources are previous studies.
+
+Create a table with one row for each pair of (one of my main findings × one relevant previous study). Order the rows by my findings, in the same order they appear in "My Results".
+
+Columns:
+1. Main finding of my study
+2. Author (Year)
+3. Corresponding finding in the previous study
+4. Agreement / Partial agreement / Disagreement
+5. Methodological differences (design, sample size and population, setting, measurement tools, follow-up)
+6. Possible explanation for the discrepancy: start with [Evidence-based] if the explanation is stated in a source, or [Hypothesis] if it is an interpretation not stated in any source
+7. Supporting evidence (exact detail or short quote from the source)
+
+Do not invent data, references, or explanations. If information is unavailable, write "Not reported."

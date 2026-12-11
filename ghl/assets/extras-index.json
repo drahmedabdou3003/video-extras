@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-08T02:34:08.966Z",
-  "count": 15,
+  "generated_at": "2026-12-11T19:56:46.571Z",
+  "count": 16,
   "items": [
+    {
+      "slug": "discussion-comparison-table",
+      "url": "https://resources.ahmedabdou.net/discussion-comparison-table",
+      "title": "فصل الـ Discussion في أيام: قارن نتائجك بالدراسات السابقة في جدول",
+      "short_title": "برومبت جدول المناقشة",
+      "eyebrow": "PROMPT · GEMINI NOTEBOOK",
+      "description": "برومبت بالعربي والإنجليزي يقارن كل نتيجة من نتائج رسالتك بالدراسات السابقة في جدول واحد: الاتفاق والاختلاف والفروق المنهجية والتفسير، مع خطوات الشغل على Gemini Notebook.",
+      "tags": [
+        "Gemini Notebook",
+        "فصل المناقشة",
+        "برومبت"
+      ],
+      "video_url": "https://www.facebook.com/reel/1209092681772806/",
+      "thumb": "https://drahmedabdou3003.github.io/video-extras/ghl/assets/thumbs/discussion-comparison-table.jpg",
+      "published_at": "2026-12-11",
+      "type": "prompt"
+    },
     {
       "slug": "zotero-references",
       "url": "https://resources.ahmedabdou.net/zotero-references",

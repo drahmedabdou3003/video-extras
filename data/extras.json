@@ -899,5 +899,101 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "discussion-comparison-table",
+    "requested_file": [
+      "discussion"
+    ],
+    "status": "published",
+    "published_at": "2026-12-11",
+    "eyebrow": "PROMPT · GEMINI NOTEBOOK",
+    "title": "فصل الـ Discussion في أيام: قارن نتائجك بالدراسات السابقة في جدول",
+    "short_title": "برومبت جدول المناقشة",
+    "description": "برومبت بالعربي والإنجليزي يقارن كل نتيجة من نتائج رسالتك بالدراسات السابقة في جدول واحد: الاتفاق والاختلاف والفروق المنهجية والتفسير، مع خطوات الشغل على Gemini Notebook.",
+    "tags": [
+      "Gemini Notebook",
+      "فصل المناقشة",
+      "برومبت"
+    ],
+    "video_url": "https://www.facebook.com/reel/1209092681772806/",
+    "blocks": [
+      {
+        "type": "tools",
+        "title": "الأداة المستخدمة",
+        "items": [
+          {
+            "name": "Gemini Notebook (NotebookLM سابقًا)",
+            "note": "اعمل Notebook جديدة، وارفع نتايجك والدراسات السابقة كمصادر.",
+            "url": "https://notebooklm.google.com/"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "title": "خطوات الاستخدام",
+        "items": [
+          {
+            "title": "افتح Gemini Notebook",
+            "body": "واعمل Notebook جديدة."
+          },
+          {
+            "title": "ارفع ملف نتايج رسالتك",
+            "body": "وغيّر اسم المصدر إلى My Results."
+          },
+          {
+            "title": "ارفع الدراسات السابقة",
+            "body": "ملفات الـ PDF اللي هتقارن نتايجك بنتايجها، واتأكد إن المصادر المطلوبة متحددة."
+          },
+          {
+            "title": "انسخ البرومبت المناسب",
+            "body": "العربي أو الإنجليزي حسب لغة رسالتك، واستخدمه في الشات أو في Data Tables لو متاحة في حسابك."
+          },
+          {
+            "title": "راجع الجدول",
+            "body": "راجع النتايج والأرقام والمقارنات من المصادر الأصلية."
+          },
+          {
+            "title": "احفظ الجدول",
+            "body": "احفظ الرد كـ Note لو بتستخدم الشات، أو استخدم Export to Sheets، علشان ترتب المقارنات وتبدأ تكتب فصل المناقشة."
+          }
+        ]
+      },
+      {
+        "type": "prompt",
+        "title": "برومبت جدول المقارنة لفصل المناقشة",
+        "tool": "Gemini Notebook",
+        "variants": [
+          {
+            "label": "English",
+            "filename": "discussion-comparison-prompt-en.txt",
+            "text": "Use ONLY the uploaded sources. The source titled \"My Results\" contains the findings of my thesis; all other sources are previous studies.\n\nCreate a table with one row for each pair of (one of my main findings × one relevant previous study). Order the rows by my findings, in the same order they appear in \"My Results\".\n\nColumns:\n1. Main finding of my study\n2. Author (Year)\n3. Corresponding finding in the previous study\n4. Agreement / Partial agreement / Disagreement\n5. Methodological differences (design, sample size and population, setting, measurement tools, follow-up)\n6. Possible explanation for the discrepancy: start with [Evidence-based] if the explanation is stated in a source, or [Hypothesis] if it is an interpretation not stated in any source\n7. Supporting evidence (exact detail or short quote from the source)\n\nDo not invent data, references, or explanations. If information is unavailable, write \"Not reported.\""
+          },
+          {
+            "label": "عربي",
+            "filename": "discussion-comparison-prompt-ar.txt",
+            "text": "استخدم المصادر المرفوعة فقط. المصدر الذي يحمل اسم My Results يحتوي على نتائج رسالتي العلمية، بينما تمثل جميع المصادر الأخرى الدراسات السابقة.\n\nأنشئ جدولًا يحتوي على صف مستقل لكل مقارنة بين إحدى النتائج الرئيسية لدراستي وإحدى الدراسات السابقة ذات الصلة. رتّب الصفوف حسب نتائج دراستي، وبنفس ترتيب ظهورها في ملف My Results.\n\nأعمدة الجدول المطلوبة:\n1. النتيجة الرئيسية لدراستي.\n2. اسم المؤلف وسنة النشر.\n3. النتيجة المقابلة في الدراسة السابقة.\n4. الاتفاق أو الاتفاق الجزئي أو الاختلاف بين النتائج.\n5. الاختلافات المنهجية، بما يشمل تصميم الدراسة، وحجم العينة وخصائصها، ومكان الدراسة، وأدوات القياس، ومدة المتابعة.\n6. التفسير المحتمل لاختلاف النتائج: ابدأ بعبارة [مدعوم بالأدلة] إذا كان التفسير مذكورًا في أحد المصادر، أو [فرضية محتملة] إذا كان تفسيرًا استنتاجيًا غير مذكور في أي مصدر.\n7. الدليل الداعم، مع ذكر المعلومة المحددة أو اقتباس قصير من المصدر.\n\nلا تختلق أي بيانات أو مراجع أو تفسيرات. إذا كانت المعلومات غير متاحة في المصادر المرفوعة، فاكتب \"غير مذكور\"."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "warn",
+        "title": "خلي بالك من 3 نقاط مهمة",
+        "items": [
+          "لازم تراجع الأرقام والمعلومات والاستشهادات في الأبحاث الأصلية قبل استخدامها.",
+          "التفسيرات المحتملة مش بالضرورة حقائق علمية مثبتة، ولازم تتحقق منها قبل كتابة المناقشة.",
+          "ماترفعش أي ملفات فيها بيانات شخصية أو معلومات سرية تخص المشاركين في البحث."
+        ]
+      },
+      {
+        "type": "note",
+        "tone": "ok",
+        "title": "الـ AI مش بيكتب فصل المناقشة بدالك",
+        "items": [
+          "هو بيرتبلك الأدلة، وإنت اللي بتحلل وتفسّر وتكتب."
+        ]
+      }
+    ]
   }
 ]
